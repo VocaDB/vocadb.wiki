@@ -1,0 +1,11 @@
+VocaDB is a Vocaloid Database with translated artists, albums, music videos and more. Our goal is to be the most accurate and complete source of Vocaloid discography and artists.
+
+The software is based on Microsoft ASP.NET MVC 4 (.NET 4.5), jQuery, jQuery UI, Twitter Bootstrap, Knockout, and it uses a SQL database through the NHibernate ORM.
+
+Credits for other 3rd party resources used:
+
+  * qtip2 (http://craigsworks.com/projects/qtip2/)
+  * jQWidgets (http://www.jqwidgets.com/)
+  * background by みゆ (http://www.pixiv.net/member_illust.php?mode=medium&illust_id=34786809)
+
+Note: repo move from Google Code SVN pending.
