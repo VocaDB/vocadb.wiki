@@ -15,7 +15,7 @@ Additionally, most queries accept these common filters:
   * start: first entry index, starting from 0 (optional, defaults to 0)
   * maxEntries: number of entries to return (max. 10) (optional, defaults to 10).
   * getTotalCount: whether total number of entries matching the filter should be returned. This causes some extra overhead, so specify this as false if you don't need it.
-  * nameMatchMode: mode for matching names. Possible values are Auto, Partial, Exact, Words (optional, defaults to Exact). [[http://blog.vocadb.net/names-and-translations-on-vocadb/|See the blog for more info]].
+  * nameMatchMode: mode for matching names. Possible values are Auto, Partial, Exact, Words (optional, defaults to Exact). [[See the blog for more info|http://blog.vocadb.net/names-and-translations-on-vocadb/]].
 
 Some queries allow you to filter which components are to be included. Currently, these filters are specified as boolean values, for example includeArtists=true causes the list of artists to be included with the song or album, whereas specifying includeArtists=false leaves out the list. It's preferable to only include the components that you need, as this can make the query a lot faster, and also reduces the data transfer need.
 
