@@ -17,9 +17,23 @@ Freely translated and interpreted from http://docs.bilibili.tv/wiki/%E5%88%86%E7
 * access_key: user authorization key, most likely for user account specific actions (not required for public calls)
 
 # Video info request
+Endpoint: /view
+
 ## Parameters
 * id: video ID without the "av" prefix, for example 850424
-* page: Page number
+* page: page number
 
 ## Response
 * play: number of views
+* review: number of comments
+* credit: number of ratings
+* title: title
+* description: description
+* tag: list of tags
+* pic: thumbnail URL
+* pages: total number of pages
+* author: username of the person who uploaded the video
+* mid: user ID of the person who uploaded the video (?)
+* cid: comments ID (http://comment.bilibili.tv/ <cid>. xml)
+* offsite: URL to the offsite (embeddable) player
+* create_at: when the video was uploaded
