@@ -4,6 +4,6 @@
 
 # Japanese
 * [Miku Hatsune Wiki](http://www5.atwiki.jp/hmiku/)
-* [UTAU wiki](www24.atwiki.jp/utauuuta/)
+* [UTAU wiki](http://www24.atwiki.jp/utauuuta/)
 * [Sounds39](http://sounds39.com/)
 * [NicoNicoPedia](http://dic.nicovideo.jp/)
