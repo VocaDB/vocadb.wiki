@@ -1,3 +1,6 @@
+== See also ==
+  * [API overview](Public-API)
+
 # Common API usage
 Endpoint for the most recent version of the API is `http://vocadb.net/api/`
 
