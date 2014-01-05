@@ -1,4 +1,4 @@
-== See also ==
+# See also
   * [API overview](Public-API)
 
 # Common API usage
