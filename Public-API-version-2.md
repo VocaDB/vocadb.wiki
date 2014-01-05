@@ -30,7 +30,7 @@ Example: http://vocadb.net/api/songs/121
 Optional fields: albums, artists, names, pvs, tags, thumbUrl, webLinks
 
 ## Query single song by PV
-Endpoint: `/api/songs?pvService={service}&pvId
+Endpoint: `/api/songs?pvService={service}&pvId`
 
 Example: http://vocadb.net/api/songs?pvId=sm19923781&pvService=NicoNicoDouga
 
