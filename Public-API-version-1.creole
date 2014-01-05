@@ -1,5 +1,8 @@
 ** Note that this version is now considered obsolete and will be removed at some point **
 
+== See also ==
+  * [[https://github.com/riipah/vocadb/wiki/Public-API|API overview]]
+
 == Common parameters ==
 Most endpoints accept 2 common parameters:
   * lang: content language. Possible values: Default, Japanese, Romaji, English (optional, defaults to Default).
