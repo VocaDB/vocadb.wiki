@@ -1,7 +1,7 @@
 ** Note that this version is now considered obsolete and will be removed at some point **
 
 == See also ==
-  * [[https://github.com/riipah/vocadb/wiki/Public-API|API overview]]
+  * [[API overview|Public-API]]
 
 == Common parameters ==
 Most endpoints accept 2 common parameters:
