@@ -1,6 +1,6 @@
 = Overview =
 
-> Note! This is the documentation for the first version of the API. See https://github.com/riipah/vocadb/wiki/Public-API for the most recent version.
+**Note! This is the documentation for the first version of the API. See https://github.com/riipah/vocadb/wiki/Public-API for the most recent version.**
 
 VocaDB provides a public API for accessing artist, album and song information. All API endpoints support both XML and JSON. The first version of the API will be provided "on demand" meaning it will be mostly developed based on requests by parties who have need for such an API. Version 2 will be more strictly REST-oriented, and be based on ASP.NET MVC Web API.
 
