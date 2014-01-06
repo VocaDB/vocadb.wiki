@@ -1,5 +1,6 @@
 # See also
   * [API overview](Public-API)
+  * [API documentation](http://vocadb.net/apiHelp)
 
 # Common API usage
 Endpoint for the most recent version of the API is `http://vocadb.net/api/`
@@ -20,22 +21,3 @@ Some queries allow you to filter which components are to be included. By default
 Generally listings return only partial data while querying a single entry by ID returns full contents. For translations, the current convention is to return all names (including translations and aliases) for root entities (the entities being queried), and only one name (determined by the lang parameter) for child entities.
 
 For example, when querying albums, all names will be included for the album itself, but linked artists will only include one name, and no translations or aliases.
-
-# Songs
-## Query single song by ID
-Endpoint: `/api/songs/{id}`
-
-Example: http://vocadb.net/api/songs/121
-
-Optional fields: albums, artists, names, pvs, tags, thumbUrl, webLinks
-
-## Query single song by PV
-Endpoint: `/api/songs?pvService={service}&pvId={pvid}`
-
-Example: http://vocadb.net/api/songs?pvId=sm19923781&pvService=NicoNicoDouga
-
-Optional fields: albums, artists, names, pvs, tags, thumbUrl, webLinks
-
-Other parameters:
-* pvservice (required): PV service. Possible values are NicoNicoDouga, Youtube, SoundCloud, Vimeo, Piapro and Bilibili.
-* pvid (required): PV ID, format varies by service. For example, for NicoNicoDouga, this is the "sm" ID.
