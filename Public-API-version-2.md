@@ -22,4 +22,6 @@ All artists, albums and songs may have a number of names in different languages.
 
 When you request entries from the API, by default only the primary display name in the default language (in the `DefaultName` field) and the language option of that name (in the `DefaultLanguage` field) for that entry are returned. If you specify a content language using the "lang" query parameter, the localized name for that language will be provided in the `LocalizedName` field. A comma-separated list of the other names is provided in the `AdditionalNames` field. This should be enough for most cases, so you don't need to request the full list of names (the `Names` optional field). Usually you only need to request the full list of names if you need language options for each name.
 
+This is different for child entities though. At the moment, the translated primary display name for the child entities will be in the `Name` field. If no content language is specified, this is the name in the default language.
+
 For more information about the names and translations on VocaDB, see the [blog entry](http://blog.vocadb.net/names-and-translations-on-vocadb/).
