@@ -17,7 +17,7 @@ Additionally, the following parameters are commonly used:
 
 Some queries allow you to filter which components are to be included. By default none of the optional components are included. You can specify the optional components with the "fields" parameter. This parameter contains a list of comma-separated field names, for example `/api/songs/1?fields=artists,names`. It's preferable to only include the components that you need, as this can make the query a lot faster, and also reduces the data transfer need.
 
-# API responses
-Generally listings return only partial data while querying a single entry by ID returns full contents. For translations, the current convention is to return all names (including translations and aliases) for root entities (the entities being queried), and only one name (determined by the lang parameter) for child entities.
+# Names and translations
+All artists, albums and songs may have a number of names in different languages. Currently there are 4 language options: Non-English (Japanese in the API), Romaji, English and Unspecified. Aliases are Unspecified language, generally entries have at most 1 name for each of the other languages, representing translations of the primary display name.
 
-For example, when querying albums, all names will be included for the album itself, but linked artists will only include one name, and no translations or aliases.
+When you request entries from the API, by default only the primary display name in the default language (in the `DefaultName` field) and the language option of that name (in the `DefaultLanguage` field) for that entry are returned. If you specify a content language using the "lang" query parameter, the localized name for that language will be provided in the `LocalizedName` field. A comma-separated list of the other names is provided in the `AdditionalNames` field. This should be enough for most cases, so you don't need to request the full list of names (the `Names` optional field). Usually you only need to request the full list of names if you need language options for each name.
