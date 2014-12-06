@@ -29,7 +29,7 @@ When you request entries from the API, by default the response contains the name
 
 The `DefaultName` and `DefaultNameLanguage` fields are provided for all root entities, but not necessarily for all child entities.
 
+For more information about the names and translations on VocaDB, see the [blog entry](http://blog.vocadb.net/names-and-translations-on-vocadb/).
+
 ## Deprecation notice
 For backwards compatibility, a `LocalizedName` field is also provided when a language option is specified. The `Name` field, which is provided every time, should be used instead. The `AdditionalNames` field is also populated when a language option is specified, but this field is intended to be made completely optional, and would be available only when the AdditionalNames field parameter is specified. This means, if you need the `AdditionalNames` field, you should always request it by specifying the optional field.
-
-For more information about the names and translations on VocaDB, see the [blog entry](http://blog.vocadb.net/names-and-translations-on-vocadb/).
