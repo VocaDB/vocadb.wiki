@@ -25,7 +25,12 @@ Using the VocaDB is free, regardless of your purpose. However, we ask that if yo
 # Names and translations
 All artists, albums and songs may have a number of names in different languages. Currently there are 4 language options: Non-English (Japanese in the API), Romaji, English and Unspecified. Aliases are Unspecified language, generally entries have at most 1 name for each of the other languages, representing translations of the primary display name.
 
-When you request entries from the API, by default the response contains the name in the default language (in the `DefaultName` field) and the localized name in the `Name` field for that entry. The language of the localized name field is determined by specifying the "lang" query parameter. The default language option is provided in the `DefaultNameLanguage` field. Additionally, a comma-separated list of the other names can be provided in the optional `AdditionalNames` field. These fields should be enough for most cases, so you don't need to request the full list of names (the `Names` optional field). Usually you only need to request the full list of names if you need language options for each name.
+When you request entries from the API, the response contains the following fields:
+* `DefaultName` is the entry name in the default language.
+* `DefaultNameLanguage` specifies the language option of the `DefaultName` field.
+* `Name` is the localized entry name, as specified by the _lang_ query parameter. If the _lang_ query parameter is not specified, or it has the value `Default`, this will be the same as `DefaultName`.
+
+Additionally, a comma-separated list of the other names can be provided in the optional `AdditionalNames` field. These fields should be enough for most cases, so you don't need to request the full list of names (the `Names` optional field). Usually you only need to request the full list of names if you need language options for each name.
 
 The `DefaultName` and `DefaultNameLanguage` fields are provided for all root entities, but not necessarily for all child entities.
 
