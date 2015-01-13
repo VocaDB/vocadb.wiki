@@ -3,10 +3,12 @@
 * RAM: 1GB for the site, 4GB or so for the database.
 * Microsoft SQL Server 2012 or newer (can be made to run on 2010 with some code changes). SQL Server 2012 SP2 or newer recommended.
 * Visual Studio 2013 with TypeScript.
+* IIS (7.5 or newer) or IIS Express.
 
 # Configuration
 The main web.config refers to additional configuration files which contain sensitive settings such as passwords and connection strings. These files are: appsettings.config, connections.config (connection strings), machinekey.config (can be an empty machinekey element) and smtp.config (for SMTP settings). These configuration files are NOT in the version control because of their sensitive contents. You'll have to create them yourself, with the relevant settings.
 
+Make sure you give write permissions to the web folder for whatever account you're using for running the site (such as your own user account or IIS AppPool (recommended if running in IIS)).
 
 ## Minimal configuration
 ### appsettings.config
@@ -36,3 +38,6 @@ The main web.config refers to additional configuration files which contain sensi
 ### smtp.config
     <?xml version='1.0' encoding='utf-8'?>
     <smtp />
+
+# Database configuration
+You'll need to create an empty database, by default called "VocaloidSite", but can be anything. Compatibility level at least SQL Server 2012 (110) and collation anything case insensitive (CI). At the moment, the schema isn't anywhere online, you'll need to get the current database schema from me.
