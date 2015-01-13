@@ -1,0 +1,38 @@
+# Requirements
+* OS: Windows 7, Windows Server 2012 R2 or newer.
+* RAM: 1GB for the site, 4GB or so for the database.
+* Microsoft SQL Server 2012 or newer (can be made to run on 2010 with some code changes). SQL Server 2012 SP2 or newer recommended.
+* Visual Studio 2013 with TypeScript.
+
+# Configuration
+The main web.config refers to additional configuration files which contain sensitive settings such as passwords and connection strings. These files are: appsettings.config, connections.config (connection strings), machinekey.config (can be an empty machinekey element) and smtp.config (for SMTP settings). These configuration files are NOT in the version control because of their sensitive contents. You'll have to create them yourself, with the relevant settings.
+
+
+## Minimal configuration
+### appsettings.config
+    <?xml version='1.0' encoding='utf-8'?>
+    <appSettings>
+	<add key="ConnectionStringName" value="Local" />
+	<!-- Host address of the site. Appended to absolute URLs. May be HTTP or HTTPS -->
+	<add key="HostAddress" value="http://localhost:39390" />
+	<!-- Host address used for login or otherwise when SSL should be used. -->
+	<add key="HostAddressSecure" value="http://localhost:39390" />
+	<add key="StaticContentPath" value="C:\VocaDB-data\" />
+	<add key="StaticContentHost" value="http://localhost:39392/vdbstatic" />
+	<add key="StaticContentHostSSL" value="http://localhost:39392/vdbstatic" />
+    </appSettings>
+
+### connections.config
+    <?xml version='1.0' encoding='utf-8'?>
+    <connectionStrings>
+        <!-- Use IIS AppPool -->
+        <add name="Local" connectionString="Data Source=.;Initial Catalog=VocaloidSite; Trusted_Connection=True;" />
+    </connectionStrings>
+
+### machinekey.config
+    <?xml version='1.0' encoding='utf-8'?>
+    <machineKey />
+
+### smtp.config
+    <?xml version='1.0' encoding='utf-8'?>
+    <smtp />
