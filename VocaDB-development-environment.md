@@ -3,7 +3,7 @@
 * RAM: 1GB for the site, 4GB or so for the database.
 * Microsoft SQL Server 2012 or newer (can be made to run on 2010 with some code changes). SQL Server 2012 SP2 or newer recommended.
 * Visual Studio 2013 with TypeScript.
-* IIS (7.5 or newer) or IIS Express.
+* IIS (7.5 or newer) or IIS Express. Windows Communication Foundation (WCF) feature needs to be enabled.
 
 # Configuration
 The main web.config refers to additional configuration files which contain sensitive settings such as passwords and connection strings. These files are: appsettings.config, connections.config (connection strings), machinekey.config (can be an empty machinekey element) and smtp.config (for SMTP settings). These configuration files are NOT in the version control because of their sensitive contents. You'll have to create them yourself, with the relevant settings.
