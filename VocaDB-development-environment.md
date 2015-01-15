@@ -1,7 +1,7 @@
 # Requirements
 * OS: Windows 7, Windows Server 2012 R2 or newer.
 * RAM: 1GB for the site, 4GB or so for the database.
-* Microsoft SQL Server 2012 or newer (can be made to run on 2010 with some code changes). SQL Server 2012 SP2 or newer recommended.
+* Microsoft SQL Server 2012 or newer (can be made to run on 2010 with some code changes). SQL Server 2012 SP2 or newer recommended. SQL Server Express and LocalDB *should* work, but not tested.
 * Visual Studio 2013 with TypeScript.
 * IIS (7.5 or newer) or IIS Express. Windows Communication Foundation (WCF) feature needs to be enabled.
 
