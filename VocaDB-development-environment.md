@@ -41,4 +41,8 @@ Make sure you give write permissions to the web folder for whatever account you'
     <smtp />
 
 # Database configuration
-You'll need to create an empty database, by default called "VocaloidSite", but can be anything. Compatibility level at least SQL Server 2012 (110) and collation anything case insensitive (CI). Then download the [schema creation script](http://vocaloid.eu/vocadb/empty-mssql.sql) and run it against that database. Finally run migrations from the VocaDb.Migrations assembly using FluentMigrator.
+You'll need to create an empty database, by default called "VocaloidSite", but can be anything. Compatibility level at least SQL Server 2012 (110) and collation anything case insensitive (CI). 
+
+Then download the [schema creation script](http://vocaloid.eu/vocadb/empty-mssql.sql) and run it against that database. 
+
+Finally, run migrations from the VocaDb.Migrations assembly using FluentMigrator.
