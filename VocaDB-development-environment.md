@@ -6,10 +6,8 @@
 * IIS (7.5 or newer) or IIS Express. Windows Communication Foundation (WCF) feature needs to be enabled.
 * .NET Framework 4.5.
 
-# Configuration
+# web.config
 The main web.config refers to additional configuration files which contain sensitive settings such as passwords and connection strings. These files are: appsettings.config, connections.config (connection strings), machinekey.config (can be an empty machinekey element) and smtp.config (for SMTP settings). These configuration files are NOT in the version control because of their sensitive contents. You'll have to create them yourself, with the relevant settings.
-
-Make sure you give write permissions to the web folder for whatever account you're using for running the site (such as your own user account or IIS AppPool (recommended if running in IIS)).
 
 ## Minimal configuration
 ### appsettings.config
@@ -39,6 +37,11 @@ Make sure you give write permissions to the web folder for whatever account you'
 ### smtp.config
     <?xml version='1.0' encoding='utf-8'?>
     <smtp />
+
+# Web server (IIS) configuration
+Make sure you give write permissions to the web folder for whatever account you're using for running the site (such as your own user account or IIS AppPool (recommended if running in IIS)).
+
+You'll need to enable the DELETE verb for IIS/IIS express: see [here](http://geekswithblogs.net/michelotti/archive/2011/05/28/resolve-404-in-iis-express-for-put-and-delete-verbs.aspx) how.
 
 # Database configuration
 You'll need to create an empty database, by default called "VocaloidSite", but can be anything. Compatibility level at least SQL Server 2012 (110) and collation anything case insensitive (CI). 
