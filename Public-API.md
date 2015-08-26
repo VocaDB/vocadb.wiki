@@ -14,7 +14,7 @@ The API supports XML and JSON. The response format is determined by the HTTP "Ac
 
 Some queries allow you to filter which components are to be included. By default none of the optional components are included. You can specify the optional components with the "fields" parameter. This parameter contains a list of comma-separated field names, for example `/api/songs/1?fields=artists,names`. It's preferable to only include the components that you need, as this can make the query a lot faster, and also reduces the data transfer need.
 
-See the [API description](http://vocadb.net/apiHelp).
+See the [API description](http://vocadb.net/api) and [API demo](http://vocaloid.eu/vocadb/AlbumApiDemo.html) for further information.
 
 ## Cross-domain support
 The recommended method for cross-domain JavaScript calls is to use [CORS (Cross-origin resource sharing)](http://en.wikipedia.org/wiki/Cross-origin_resource_sharing).
