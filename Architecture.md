@@ -23,7 +23,7 @@ Based on knockout.js model-view-viewmodel-pattern (MVVM), these are the classes 
 For example, SongEditViewModel.ts, SongDetailsViewModel.ts, AlbumDetailsViewModel.ts.
 
 # Server (frontend)
-Frontend (user interface) -related things on the server side. Server side code is all written in C#, based on the ASP.NET MVC framework.
+Frontend (user interface) -related things on the server side. Mostly in VocaDb.Web project. Server side code is all written in C#, based on the ASP.NET MVC framework.
 
 ## Views
 Almost all views on VocaDB are using ASP.NET MVC Razor and are thus processed server-side. Views can bind to both client-side (knockout) and server-side (.NET) viewmodels. 
@@ -49,8 +49,8 @@ ASP.NET MVC Web API controllers handle mostly JSON requests. These are called by
 
 For example, SongApiController.cs, AlbumApiController.cs.
 
-# Server side (backend)
-Code not directly related to the user interface. This is also written in C#, but contains no references to ASP.NET MVC.
+# Server (backend)
+Code not directly related to the user interface. Mostly in VocaDb.Model project. This is also written in C#, but contains no references to ASP.NET MVC.
 
 ## Services
 With database-related logic, reusable by multiple controllers (MVC and Web API). Generally these manage domain objects and call the database through the database abstraction layer. 
