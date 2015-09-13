@@ -10,12 +10,12 @@ Classes with some reusable programming logic, not related to any specific view. 
 ## Datacontracts
 Domain objects returned from the server through the web API. These are all interfaces with no programming logic. 
 
-For example, SongContract, UserContract.
+For example, SongContract.ts, UserContract.ts.
 
 ## Repositories
 Usually these call the web APIs, returning or posting datacontracts to/from the server.
 
-For example, SongRepository, AlbumRepository.
+For example, SongRepository.ts, AlbumRepository.ts.
 
 ## Viewmodels
 Based on knockout.js model-view-viewmodel-pattern (MVVM), these are the classes with UI-related logic on the client side. Usually theres at least one viewmodel per view, but viewmodels may contain other partial viewmodels. Viewmodels load datacontracts from the server through repositories.
