@@ -1,5 +1,5 @@
 
-![](http://vocaloid.eu/vocadb/Architecture.png)
+![](http://vocaloid.eu/vocadb/Architecture.png?refresh=true)
 
 # Client
 Everything executed client side (in the web browser). Most of the client side code is written in TypeScript.
