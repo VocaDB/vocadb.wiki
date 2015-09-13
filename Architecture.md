@@ -1,5 +1,5 @@
 
-![](http://vocaloid.eu/vocadb/Architecture.png?refresh=true)
+![](http://vocaloid.eu/vocadb/Architecture.png?refresh2=true)
 
 # Overview
 Since VocaDB is a web application, the architecture can be divided into 2 main layers: client and server. Server can further be divided into 2 sub-layers: the frontend/UI layer and backend layer.
