@@ -1,6 +1,11 @@
 
 ![](http://vocaloid.eu/vocadb/Architecture.png?refresh=true)
 
+# Overview
+Since VocaDB is a web application, the architecture can be divided into 2 main layers: client and server. Server can further be divided into 2 sub-layers: the frontend/UI layer and backend layer.
+
+Client is based on the model-view-viewmodel pattern that is used by knockout.js. Server's frontend layer is based on the model-view-controller (MVC) pattern while the backend uses repository pattern.
+
 # Client
 Everything executed client side (in the web browser). Most of the client side code is written in TypeScript.
 
