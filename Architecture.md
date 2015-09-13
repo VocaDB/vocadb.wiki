@@ -33,7 +33,7 @@ For example, Song/Details.cshtml, Album/Details.cshtml.
 ## Controllers
 ASP.NET MVC controllers, for handling HTTP requests.
 
-These manage domain objects through server-side repositories. In simple cases, when the logic does not need to be reused by other controllers, controllers may bypass the repositories and call the database abstraction layer directly. 
+These manage domain objects through server-side services. In simple cases, when the logic does not need to be reused by other controllers, controllers may bypass the services and call the database abstraction layer directly. 
 
 Controllers pass either datacontracts or viewmodels to views. In simple cases datacontracts (or even plain domain objects) are enough, but if the view needs some additional view-specific information such as user permissions then viewmodels are returned.
 
@@ -45,19 +45,19 @@ View-specific classes with simple programming logic. Returned by the controller 
 For example, SongDetailsViewModel.cs, SongEditViewModel.cs.
 
 ## Web APIs
-ASP.NET MVC Web API controllers handle mostly JSON requests. These are called by the client-side repositories, and similar to MVC controllers usually they call repositories. Unlike MVC repositories though, Web APIs always return  datacontracts, because the objects need to be serializable.
+ASP.NET MVC Web API controllers handle mostly JSON requests. These are called by the client-side repositories, and similar to MVC controllers usually they call services. Unlike MVC controllers though, Web APIs always return  datacontracts, because the objects need to be serializable.
 
 For example, SongApiController.cs, AlbumApiController.cs.
 
 # Server side (backend)
 Code not directly related to the user interface. This is also written in C#, but contains no references to ASP.NET MVC.
 
-## Repositories
+## Services
 With database-related logic, reusable by multiple controllers (MVC and Web API). Generally these manage domain objects and call the database through the database abstraction layer. 
 
-Repositories generally return datacontracts to the controller, but in simple cases they may return plain domain objects as well, when the domain objects are serializable or they don't need to be serialized.
+Services generally return datacontracts to the controller, but in simple cases they may return plain domain objects as well, when the domain objects are serializable or they don't need to be serialized.
 
-There are still some of the older "Service" classes with direct references to NHibernate. These are being converted to the abstracted repository pattern. Also note that the renaming of these classes needs to be performed. 
+There are still some of the older service classes with direct references to NHibernate. These are being converted to the abstracted pattern. Also note that the renaming of these classes needs to be performed. 
 
 For example: SongQueries.cs, AlbumQueries.cs.
 
@@ -69,7 +69,7 @@ For example: Song.cs, Album.cs.
 ## Datacontracts
 Serializable, simplified representations of the domain objects. These contain very minimal programming logic. Most of the time they are POCO objects with accessors only.
 
-## Database abstraction layer
-Provides interface to the database so that the repository isn't actually tied to the database. Allows testing repository logic without involving the real SQL database. The common abstraction layer which is enough for most cases provides basic CRUD operations and a LINQ interface for querying the database.
+## Repositories
+Provides abstracted interface to the database so that the service isn't actually tied to the database. Allows testing repository logic without involving the real SQL database. The common abstraction layer which is enough for most cases provides basic CRUD operations and a LINQ interface for querying the database.
 
 For example: IRepository, implemented by NHibernateRepository.cs.
