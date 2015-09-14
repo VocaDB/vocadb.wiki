@@ -13,7 +13,7 @@ Everything executed client side (in the web browser). Most of the client side co
 Classes with some reusable programming logic, not related to any specific view. On client side this is mostly enumerations and manager classes such as ResourcesManager.
 
 ## Datacontracts
-Domain objects returned from the server through the web API. These are all interfaces with no programming logic. 
+Datacontracts are data transfer objects. Domain objects returned from the server through the web API. These are all fully serializable interfaces with no programming logic. 
 
 For example, SongContract.ts, UserContract.ts.
 
@@ -60,14 +60,14 @@ Code not directly related to the user interface. Mostly in VocaDb.Model project.
 ## Services
 With database-related logic, reusable by multiple controllers (MVC and Web API). Generally these manage domain objects and call the database through the database abstraction layer. 
 
-Services generally return datacontracts to the controller, but in simple cases they may return plain domain objects as well, when the domain objects are serializable or they don't need to be serialized.
+Services generally pass datacontracts to the controller, but in simple cases they may return plain domain objects as well, when those domain objects are serializable or they don't need to be serialized.
 
 There are still some of the older service classes with direct references to NHibernate. These are being converted to the abstracted pattern. Also note that the renaming of these classes needs to be performed. 
 
 For example: SongQueries.cs, AlbumQueries.cs.
 
 ## Domain objects
-Classes that are mostly persisted in the database. May contain programming logic, but usually only related to that particular domain object. Inter-object logic is all in the repositories or controllers.
+Classes that are mostly persisted in the database. May contain programming logic, but usually only related to that particular domain object. Inter-object logic is all in the services or controllers.
 
 For example: Song.cs, Album.cs.
 
@@ -75,6 +75,6 @@ For example: Song.cs, Album.cs.
 Serializable, simplified representations of the domain objects. These contain very minimal programming logic. Most of the time they are POCO objects with accessors only.
 
 ## Repositories
-Provides abstracted interface to the database so that the service isn't actually tied to the database. Allows testing repository logic without involving the real SQL database. The common abstraction layer which is enough for most cases provides basic CRUD operations and a LINQ interface for querying the database.
+Provides abstracted interface to the database so that the service layer isn't actually tied to the database. Allows testing most of the programming logic without involving the real SQL database. The common abstraction layer which is enough for most cases provides basic CRUD operations and a LINQ interface for querying the database.
 
 For example: IRepository, implemented by NHibernateRepository.cs.
