@@ -6,6 +6,9 @@
 * IIS (7.5 or newer) or IIS Express. Windows Communication Foundation (WCF) feature needs to be enabled.
 * .NET Framework 4.6.
 
+# Formatting
+Line endings and indentation are configured by [EditorConfig](http://editorconfig.org/). There's a plugin for almost any major IDE/text editor. Please install that plugin before editing the code files.
+
 # web.config
 The main web.config refers to additional configuration files which contain sensitive settings such as passwords and connection strings. These files are: appsettings.config, connections.config (connection strings), machinekey.config (can be an empty machinekey element) and smtp.config (for SMTP settings). These configuration files are NOT in the version control because of their sensitive contents. You'll have to create them yourself, with the relevant settings.
 
