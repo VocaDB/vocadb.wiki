@@ -4,7 +4,7 @@
 * Tags also have a surrogate identity (ID) integer key which is unique. Some associations are done based on this key.
 * Tags can be references by either the tag name or surrogate ID. 
  * /Tag/Details/[tagName] or /Tag/DetailsById/[tagId].
-* Because tag name is the primary key it's not easy to change because all associations would need to be changed as well and not all of these can be handled with automatic database cascades. Generally, ORMs like NHibernate don't support changing the primary key - it's supposed to be immutable.
+* Because tag name is the primary key, it's not easy to change because all associations would need to be changed as well and not all of these can be handled with automatic database cascades. Generally, ORMs like NHibernate don't support changing the primary key - it's assumed to be immutable.
 
 # Future planning: suggestion
 * Add localized name fields for all tags: English, Romanized and Japanese name.
