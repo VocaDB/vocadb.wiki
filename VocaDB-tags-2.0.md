@@ -12,9 +12,9 @@
 * Add "URL name" for tags. This is a SEO-friendly name based on the English/Romanized name. We already have code for this in UrlFriendlyNameFactory.
 * For new tags, tag name (primary key) is generated, and it will never change.
 * Change all references to ID + URL name combination, where ID is constant.
- * For example, /T/123/power-metal, where tag ID is 123 and URL name is power-metal,
+ * For example, /T/123/power-metal, where tag ID is 123 and URL name is power-metal (based on the English name "power metal").
 * Original tag name will still be used for database references, but will not be shown externally in any way.
 
 # Open issues
-* Should localized name be unique? There should be no need for duplicate tag names, this would only make things complicated.
+* Should localized name be unique? Even if there is no technical requirement to make them unique, there should be no need for duplicate tag names, this would only make things complicated.
 * How to generate tag name for new tags? Maybe this could be just a GUID? Or something like "generated-[ID]", where [ID] is tag ID.
