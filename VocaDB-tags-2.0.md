@@ -6,6 +6,8 @@
  * /Tag/Details/[tagName] or /Tag/DetailsById/[tagId].
 * Because tag name is the primary key, it's not easy to change because all associations would need to be changed as well and not all of these can be handled with automatic database cascades. Generally, ORMs like NHibernate don't support changing the primary key - it's assumed to be immutable.
 
+![](http://i.imgur.com/vZ5LmIz.png)
+
 # Future planning: suggestion
 * Add localized name fields for all tags: English, Romanized and Japanese name.
  * There should be no restrictions for characters used in these names.
@@ -17,4 +19,4 @@
 
 # Open issues
 * Should localized name be unique? Even if there is no technical requirement to make them unique, there should be no need for duplicate tag names, this would only make things complicated.
-* How to generate tag name for new tags? Maybe this could be just a GUID? Or something like "generated-[ID]", where [ID] is tag ID.
+* How to generate tag name for new tags? Maybe this could be just a GUID (one problem with this: currently tag name is limited to 30 characters while a GUID is at least 32)? Or something like "generated-[ID]", where [ID] is tag ID.
