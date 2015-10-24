@@ -1,6 +1,6 @@
 # Current status of tags
-* Tag names are alphanumeric with some special characters: underscore and dash.
-* Tag name is the primary key - most associations are done based on the tag name.
+* Tag names are alphanumeric with some special characters (underscore and dash).
+* Tag name is the primary key in database - most associations are done based on the tag name.
 * Tags also have a surrogate identity (ID) integer key which is unique. Some associations are done based on this key.
 * Tags can be references by either the tag name or surrogate ID. 
  * /Tag/Details/[tagName] or /Tag/DetailsById/[tagId].
@@ -10,11 +10,11 @@
 * Add localized name fields for all tags: English, Romanized and Japanese name.
  * There should be no restrictions for characters used in these names.
 * Add "URL name" for tags. This is a SEO-friendly name based on the English/Romanized name. We already have code for this in UrlFriendlyNameFactory.
-* For new tags, tag name (primary key) is generated based on the URL name, but it will not change if the URL name is changed.
+* For new tags, tag name (primary key) is generated, and it will never change.
 * Change all references to ID + URL name combination, where ID is constant.
  * For example, /T/123/power-metal, where tag ID is 123 and URL name is power-metal,
 * Original tag name will still be used for database references, but will not be shown externally in any way.
 
 # Open issues
 * Should localized name be unique? There should be no need for duplicate tag names, this would only make things complicated.
-* How to generate tag name for new tags? Maybe this could be just a GUID?
+* How to generate tag name for new tags? Maybe this could be just a GUID? Or something like "generated-[ID]", where [ID] is tag ID.
