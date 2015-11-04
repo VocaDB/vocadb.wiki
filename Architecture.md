@@ -4,10 +4,10 @@
 # Overview
 Since VocaDB is a web application, the architecture can be divided into 2 main layers: client and server. Server can further be divided into 2 sub-layers: the frontend/UI layer and backend layer.
 
-Client is based on the model-view-viewmodel pattern that is used by knockout.js. Server's frontend layer is based on the model-view-controller (MVC) pattern while the backend uses repository pattern.
+Client is based on the model-view-viewmodel (MVVM) pattern that is used by [knockout.js](http://knockoutjs.com/). Server's frontend layer is based on the model-view-controller (MVC) pattern while the backend uses mainly repository pattern.
 
 # Client
-Everything executed client side (in the web browser). Most of the client side code is written in TypeScript.
+Consists of everything executed client side (in the web browser). Most of the client side code is written in [TypeScript](http://www.typescriptlang.org/), with some of the older parts in plain JavaScript.
 
 ## Models
 Classes with some reusable programming logic, not related to any specific view. On client side this is mostly enumerations and manager classes such as ResourcesManager.
@@ -23,7 +23,7 @@ Usually these call the web APIs, returning or posting datacontracts to/from the 
 For example, SongRepository.ts, AlbumRepository.ts.
 
 ## Viewmodels
-Based on knockout.js model-view-viewmodel-pattern (MVVM), these are the classes with UI-related logic on the client side. Usually theres at least one viewmodel per view, but viewmodels may contain other partial viewmodels. Viewmodels load datacontracts from the server through repositories.
+Based on knockout.js model-view-viewmodel-pattern, these are the classes with UI-related logic on the client side. Usually theres at least one viewmodel per view, but viewmodels may contain other partial viewmodels. Viewmodels load datacontracts from the server through repositories.
 
 For example, SongEditViewModel.ts, SongDetailsViewModel.ts, AlbumDetailsViewModel.ts.
 
