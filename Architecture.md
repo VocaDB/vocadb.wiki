@@ -6,6 +6,8 @@ Since VocaDB is a web application, the architecture can be divided into 2 main l
 
 Client is based on the model-view-viewmodel (MVVM) pattern that is used by [knockout.js](http://knockoutjs.com/). Server's frontend layer is based on the model-view-controller (MVC) pattern while the backend uses mainly repository pattern.
 
+The code is organized into two main projects: VocaDb.Web contains everything related to the frontend, that is client side code and server frontend (mostly ASP.NET MVC views and controllers). VocaDb.Model contains the server backend and domain objects (that are persisted in the SQL database). Additionally, there's a project for unit tests and an adaptation library for [UtaiteDB](http://utaitedb.net/) branding.
+
 # Client
 Consists of everything executed client side (in the web browser). Most of the client side code is written in [TypeScript](http://www.typescriptlang.org/), with some of the older parts in plain JavaScript.
 
