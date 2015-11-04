@@ -15,7 +15,7 @@ Consists of everything executed client side (in the web browser). Most of the cl
 Classes with some reusable programming logic, not related to any specific view. On client side this is mostly enumerations and manager classes such as ResourcesManager.
 
 ## Datacontracts
-Datacontracts are data transfer objects. Domain objects returned from the server through the web API. These are all fully serializable interfaces with no programming logic. 
+Datacontracts are data transfer objects (DTOs). Generally they are domain objects returned from the server through the web API. These are all fully serializable interfaces with no programming logic. 
 
 For example, SongContract.ts, UserContract.ts.
 
@@ -30,7 +30,7 @@ Based on knockout.js model-view-viewmodel-pattern, these are the classes with UI
 For example, SongEditViewModel.ts, SongDetailsViewModel.ts, AlbumDetailsViewModel.ts.
 
 # Server (frontend)
-Frontend (user interface) -related things on the server side. Mostly in VocaDb.Web project. Server side code is all written in C#, based on the ASP.NET MVC framework.
+Frontend (user interface) -related things on the server side. Mostly in VocaDb.Web project. Server side code is all written in C#, based on the ASP.NET MVC framework (version 5.2).
 
 ## Views
 Almost all views on VocaDB are using ASP.NET MVC Razor and are thus processed server-side. Views can bind to both client-side (knockout) and server-side (.NET) viewmodels. 
