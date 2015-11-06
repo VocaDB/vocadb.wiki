@@ -76,7 +76,7 @@ Classes that are mostly persisted in the database. May contain programming logic
 For example: Song.cs, Album.cs.
 
 ## Datacontracts
-Serializable, simplified representations of the domain objects. These contain very minimal programming logic. Most of the time they are POCO objects with accessors only.
+Serializable, simplified representations of the domain objects. These contain very minimal programming logic. Most of the time they are POCO objects with accessors only. Datacontracts serve two purposes: 1) they are fully serializable, meaning they can be sent over the web API as JSON (or XML), and 2) they make sure all lazy properties are properly initialized (VocaDB uses 
 
 ## Repositories
 Provides abstracted interface to the database so that the service layer isn't actually tied to the database. Allows testing most of the programming logic without involving the real SQL database. The common abstraction layer which is enough for most cases provides basic CRUD operations and a LINQ interface for querying the database.
