@@ -4,7 +4,7 @@
 * Microsoft SQL Server 2012 or newer (can be made to run on 2010 with some code changes). SQL Server 2012 SP2 or newer recommended. SQL Server Express and LocalDB *should* work, but not tested.
 * Visual Studio 2015 with TypeScript (free Community version is enough).
 * IIS (7.5 or newer) or IIS Express. Windows Communication Foundation (WCF) feature needs to be enabled.
-* .NET Framework 4.6.
+* .NET Framework 4.6.2.
 
 # Formatting
 Line endings and indentation are configured by [EditorConfig](http://editorconfig.org/). There's a plugin for almost any major IDE/text editor. Please install that plugin before editing the code files.
