@@ -13,7 +13,7 @@ Content such as entry titles and descriptions can be translated into the 3 optio
 
 For more detailed explanation, see the blog posts: [names and translations on VocaDB](http://blog.vocadb.net/names-and-translations-on-vocadb/) and [http://blog.vocadb.net/vocadb-translations-system/](VocaDB translations system).
 
-# Issues
+# Issues with the current system
 * Only one Non-English translation can be added.
 * Non-English can be any language other than English: Japanese, Chinese, Spanish, etc. User cannot choose to display only Japanese names or Chinese names (that may be either original or translation).
  * Entries with no original language (such as tags) or multiple original languages (when the name is a mix of multiple languages) are especially problematic because there is no fair way of choosing the original language.
@@ -24,5 +24,7 @@ For more detailed explanation, see the blog posts: [names and translations on Vo
 
 2. Users can choose any natural language (for example Japanese or Chinese) as their content language preference. Additionally, the user can choose to use "original" or "Romanized" as their content language preference. The user would always see names in that language, whenever available. When translation for the user's preferred language is not available it's substituted with the "closest" match (for example, chosen language -> Romanized -> Original). This language would be used for sorting by name.
 
-# Requirements
+# Requirements and challenges
 The new translations system needs to support the new use cases while keeping the simplicity and performance of the current system. Simplicity means that the editor should be asked to enter the information that is necessary, but nothing more. Additionally, the system must be able to guide the editor to avoid mistakes whenever possible.
+
+Regarding performance, the main technical challenge is that because the number of possible languages is variable and not fixed, the names can no longer be inlined and need to be joined from the names table. It's not possible to make sure that there will be a match for any arbitrary language.
