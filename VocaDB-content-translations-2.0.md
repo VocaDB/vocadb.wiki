@@ -1,4 +1,5 @@
 # Definitions
+* Entry: an entity in the system: artist, album, song, tag, etc.
 * Primary name: the name that will be shown in the page title and listings for a particular entry. Primary name may be translated into multiple languages and can be used for sorting. An entry must have a primary name in at least one language.
 * Original language: language in which the entry was originally published. For example, if the song title was originally in Japanese, the original language is Japanese (or non-English). Neutral things such as tags may not have an original language at all. It's also possible that the original name is a mix of multiple languages, so that there's more than one original language.
 * Original name: primary name in the original language.
