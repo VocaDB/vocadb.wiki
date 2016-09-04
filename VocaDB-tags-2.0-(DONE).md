@@ -1,4 +1,4 @@
-**Note** The tags 2.0 feature is done, but I'm keeping the documentation here for archival purposes.
+**Note**: The tags 2.0 feature is done, but I'm keeping the documentation here for archival purposes.
 
 # Current status of tags
 * Tag names are alphanumeric with some special characters (underscore and dash).
