@@ -1,6 +1,6 @@
 # Definitions
 * Primary name: the name that will be shown in the page title and listings for a particular entry. Primary name may be translated into multiple languages and can be used for sorting. An entry must have a primary name in at least one language.
-* Original language: language in which the entry was originally published. For example, if the song title was originally in Japanese, the original language is Japanese (or non-English). Neutral things such as tags may not have an original language at all.
+* Original language: language in which the entry was originally published. For example, if the song title was originally in Japanese, the original language is Japanese (or non-English). Neutral things such as tags may not have an original language at all. It's also possible that the original name is a mix of multiple languages, so that there's more than one original language.
 * Original name: primary name in the original language.
 * Content language selection: language in which the content (entry title or description) is provided. Either non-English, Romanized, English or Unspecified.
 * Content language preference: user's preferred language selection. 
@@ -15,9 +15,13 @@ For more detailed explanation, see the blog posts: [names and translations on Vo
 # Issues
 * Only one Non-English translation can be added.
 * Non-English can be any language other than English: Japanese, Chinese, Spanish, etc. User cannot choose to display only Japanese names or Chinese names (that may be either original or translation).
+** Entries with no original language (such as tags) or multiple original languages (when the name is a mix of multiple languages) are especially problematic because there is no fair way of choosing the original language.
 * It's not possible to differentiate additional translations of the primary name (for example Russian translation) from aliases (for example an alternate Japanese name).
 
 # Goals for the new version
-Users should be able to choose any natural language as their content language preference.
+Users should be able to choose any natural language (for example Japanese or Chinese) as their content language preference. The user would always see names in that language, whenever available. Additionally, this language would be used for sorting by name.
+
+Primary name should be translated into any natural language. For example, if Japanese is the original language, the name could be translated into English, Chinese and Russian. Translations of the primary name would be shown separately from the actual aliases. For example, user's preferred language would be shown first, then romanized and original names, followed by the list of aliases. Other translations would be hidden by default (user would not see for example the Russian translation unless they set their content language preference as Russian).
 
 # Requirements
+The new translations system needs to support the new use cases while keeping the simplicity and performance of the current system. Simplicity means that the editor should be asked to enter the information that is necessary, but nothing more. Additionally, the system must be able to guide the editor to avoid mistakes whenever possible.
