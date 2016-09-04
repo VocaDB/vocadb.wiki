@@ -15,7 +15,7 @@ For more detailed explanation, see the blog posts: [names and translations on Vo
 # Issues
 * Only one Non-English translation can be added.
 * Non-English can be any language other than English: Japanese, Chinese, Spanish, etc. User cannot choose to display only Japanese names or Chinese names (that may be either original or translation).
-** Entries with no original language (such as tags) or multiple original languages (when the name is a mix of multiple languages) are especially problematic because there is no fair way of choosing the original language.
+ * Entries with no original language (such as tags) or multiple original languages (when the name is a mix of multiple languages) are especially problematic because there is no fair way of choosing the original language.
 * It's not possible to differentiate additional translations of the primary name (for example Russian translation) from aliases (for example an alternate Japanese name).
 
 # Goals for the new version
