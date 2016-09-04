@@ -1,12 +1,12 @@
 # Definitions
-* Entry: an entity in the system: artist, album, song, tag, etc.
-* Primary name: the name that will be shown in the page title and listings for a particular entry. Primary name may be translated into multiple languages and can be used for sorting. An entry must have a primary name in at least one language.
-* Original language: language in which the entry was originally published. For example, if the song title was originally in Japanese, the original language is Japanese (or non-English). Neutral things such as tags may not have an original language at all. It's also possible that the original name is a mix of multiple languages, so that there's more than one original language.
-* Original name: primary name in the original language.
-* Content language selection: language in which the content (entry title or description) is provided. Either non-English, Romanized, English or Unspecified.
-* Content language preference: user's preferred language selection. 
+* **Entry:** an entity in the system: artist, album, song, tag, etc.
+* **Primary name:** the name that will be shown in the page title and listings for a particular entry. Primary name may be translated into multiple languages and can be used for sorting. An entry must have a primary name in at least one language.
+* **Original language:** language in which the entry was originally published. For example, if the song title was originally in Japanese, the original language is Japanese (or non-English). Neutral things such as tags may not have an original language at all. It's also possible that the original name is a mix of multiple languages, so that there's more than one original language.
+* **Original name:** primary name in the original language.
+* **Content language selection:** language in which the content (entry title or description) is provided. Either non-English, Romanized, English or Unspecified.
+* **Content language preference:** user's preferred language selection. 
  * The main difference between content language selection and preference is that it's not mandatory to provide the primary name in all possible content language selections. The missing names are substituted from the closest match. For example, user requesting to display names in English will be shown English name if possible, secondary Romanized and finally Non-English.
-* Alias: all names other than the primary name. In addition to alternate names, this may include additional translations of the primary name. Aliases are always optional.
+* **Alias:** all names other than the primary name. In addition to alternate names, this may include additional translations of the primary name. Aliases are always optional.
 
 # Current state
 Content such as entry titles and descriptions can be translated into the 3 options provided by the content language selection: Non-English, Romanized and English. Aliases (including additional translations) use the Unspecified language option and can never be shown as the page title or in listings. 
