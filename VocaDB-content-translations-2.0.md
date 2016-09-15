@@ -11,7 +11,7 @@
 # Current state
 Content such as entry titles and descriptions can be translated into the 3 options provided by the content language selection: Non-English, Romanized and English. Aliases (including additional translations) use the Unspecified language option and can never be shown as the page title or in listings. 
 
-For more detailed explanation, see the blog posts: [names and translations on VocaDB](http://blog.vocadb.net/names-and-translations-on-vocadb/) and [http://blog.vocadb.net/vocadb-translations-system/](VocaDB translations system).
+For more detailed explanation, see the blog posts: [names and translations on VocaDB](http://blog.vocadb.net/names-and-translations-on-vocadb/) and [VocaDB translations system](http://blog.vocadb.net/vocadb-translations-system/).
 
 # Issues with the current system
 * Only one Non-English translation can be added.
