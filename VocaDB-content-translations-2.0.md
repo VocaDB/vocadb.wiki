@@ -31,6 +31,6 @@ For more detailed explanation, see the blog posts: [names and translations on Vo
 # Requirements and challenges
 The new translations system needs to support the new use cases while keeping the simplicity and performance of the current system. Simplicity means that the editor should be asked to enter the information that is necessary, but nothing more. Additionally, the system must be able to guide the editor to avoid mistakes whenever possible.
 
-Regarding performance, the main technical challenge is that because the number of possible languages is variable and not fixed, the names can no longer be inlined and need to be joined from the names table. It's not possible to make sure that there will be a match for any arbitrary language.
+The main technical challenge for performance is that because the number of possible languages is variable and not fixed, the names can no longer be inlined and need to be joined from the names table. It's not possible to make sure that there will be a match for any arbitrary language, so name substitution will become more difficult.
 
 Related tasks: #199 and #10
