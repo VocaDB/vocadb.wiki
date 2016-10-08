@@ -1,7 +1,7 @@
 # Overview
 VocaDB provides a public API for accessing artist, album and song information.
 
-Endpoint for the most recent version of the API is `http://vocadb.net/api/`
+Endpoint for the most recent version of the API is `https://vocadb.net/api/`
 
 The API supports XML and JSON. The response format is determined by the HTTP "Accept" header.
 
