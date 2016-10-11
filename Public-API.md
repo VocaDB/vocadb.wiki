@@ -12,6 +12,9 @@ The recommended method for cross-domain JavaScript calls is to use [CORS (Cross-
 ### Authenticated APIs
 Some APIs require authentication. These APIs must be called using CORS. **For security purposes, authenticated APIs are restricted to specific origins.** If you need to use the authenticated APIs from your client side (JavaScript) applications, you need to message us to whitelist your domain name.
 
+# API usage rules
+Using the VocaDB is free, regardless of your purpose. However, we ask that if you're making a large number of requests to our API you'd consider the strain you're causing on the server, as well as the time and effort spent by those people who maintain the database. Therefore, please consider caching the responses on your side so that you don't need to request the same data repeatedly. It would also be nice if you could use a custom user agent string so that we can easily identify the source of traffic. Finally, you could consider mentioning on your site that you're getting the information from our site. Excessive number of queries (thousands per day) without a prior permission will be considered a denial of service attack and may cause your IP to be banned from using the API.
+
 ## Commonly used parameters
   * lang: content language preference (possible values are Default, Japanese, Romaji, English).
   * start: first entry index, starting from 0 (defaults to 0)
@@ -22,9 +25,6 @@ Some APIs require authentication. These APIs must be called using CORS. **For se
 Some queries allow you to filter which components are to be included. By default none of the optional components are included. You can specify the optional components with the "fields" parameter. This parameter contains a list of comma-separated field names, for example `/api/songs/1?fields=artists,names`. It's preferable to only include the components that you need, as this can make the query a lot faster, and also reduces the data transfer need.
 
 See the [API description](http://vocadb.net/api) and [API demo](http://vocaloid.eu/vocadb/AlbumApiDemo.html) for further information.
-
-# API usage rules
-Using the VocaDB is free, regardless of your purpose. However, we ask that if you're making a large number of requests to our API you'd consider the strain you're causing on the server, as well as the time and effort spent by those people who maintain the database. Therefore, please consider caching the responses on your side so that you don't need to request the same data repeatedly. It would also be nice if you could use a custom user agent string so that we can easily identify the source of traffic. Finally, you could consider mentioning on your site that you're getting the information from our site. Excessive number of queries (thousands per day) without a prior permission will be considered a denial of service attack and may cause your IP to be banned from using the API.
 
 # Names and translations
 All artists, albums and songs may have a number of names in different languages. Currently there are 4 language options: Non-English (Japanese in the API), Romaji, English and Unspecified. Aliases are Unspecified language, generally entries have at most 1 name for each of the other languages, representing translations of the primary display name.
