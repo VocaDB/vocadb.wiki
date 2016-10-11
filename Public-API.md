@@ -1,5 +1,5 @@
 # Overview
-VocaDB provides a public API for accessing artist, album and song information.
+VocaDB provides a public REST API for accessing artist, album and song information, and more.
 
 Endpoint for the most recent version of the API is `https://vocadb.net/api/`. 
 
