@@ -1,9 +1,16 @@
 # Overview
 VocaDB provides a public API for accessing artist, album and song information.
 
-Endpoint for the most recent version of the API is `https://vocadb.net/api/`. Both http and https domains are available, but it's recommended to use HTTPS.
+Endpoint for the most recent version of the API is `https://vocadb.net/api/`. The API can be used with or without SSL (HTTPS), but SSL is recommended.
 
 The API supports XML and JSON. The response format is determined by the HTTP "Accept" header.
+
+## Cross-domain support
+The recommended method for cross-domain JavaScript calls is to use [CORS (Cross-origin resource sharing)](http://en.wikipedia.org/wiki/Cross-origin_resource_sharing).
+[JSONP](http://en.wikipedia.org/wiki/JSONP) is also supported by specifying the `callback` query parameter. For GET requests you may use either JSONP or CORS. POST requests require the use of CORS.
+
+### Authenticated APIs
+Some APIs require authentication. These APIs must be called using CORS. **For security purposes, authenticated APIs are restricted to specific origins.** If you need to use the authenticated APIs from your client side (JavaScript) applications, you need to message us to whitelist your domain name.
 
 ## Commonly used parameters
   * lang: content language preference (possible values are Default, Japanese, Romaji, English).
@@ -15,13 +22,6 @@ The API supports XML and JSON. The response format is determined by the HTTP "Ac
 Some queries allow you to filter which components are to be included. By default none of the optional components are included. You can specify the optional components with the "fields" parameter. This parameter contains a list of comma-separated field names, for example `/api/songs/1?fields=artists,names`. It's preferable to only include the components that you need, as this can make the query a lot faster, and also reduces the data transfer need.
 
 See the [API description](http://vocadb.net/api) and [API demo](http://vocaloid.eu/vocadb/AlbumApiDemo.html) for further information.
-
-## Cross-domain support
-The recommended method for cross-domain JavaScript calls is to use [CORS (Cross-origin resource sharing)](http://en.wikipedia.org/wiki/Cross-origin_resource_sharing).
-[JSONP](http://en.wikipedia.org/wiki/JSONP) is also supported by specifying the `callback` query parameter. For GET requests you may use either JSONP or CORS. POST requests require the use of CORS.
-
-### Authenticated APIs
-Some APIs require authentication. These APIs must be called using CORS. **For security purposes, authenticated APIs are restricted to specific origins.** If you need to use the authenticated APIs from your client side (JavaScript) applications, you need to message us to whitelist your domain name.
 
 # API usage rules
 Using the VocaDB is free, regardless of your purpose. However, we ask that if you're making a large number of requests to our API you'd consider the strain you're causing on the server, as well as the time and effort spent by those people who maintain the database. Therefore, please consider caching the responses on your side so that you don't need to request the same data repeatedly. It would also be nice if you could use a custom user agent string so that we can easily identify the source of traffic. Finally, you could consider mentioning on your site that you're getting the information from our site. Excessive number of queries (thousands per day) without a prior permission will be considered a denial of service attack and may cause your IP to be banned from using the API.
