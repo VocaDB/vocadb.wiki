@@ -5,17 +5,17 @@ Endpoint for the most recent version of the API is `https://vocadb.net/api/`. Th
 
 The API supports XML and JSON. The response format is determined by the HTTP "Accept" header.
 
-## Cross-domain support
+# Cross-domain support
 The recommended method for cross-domain JavaScript calls is to use [CORS (Cross-origin resource sharing)](http://en.wikipedia.org/wiki/Cross-origin_resource_sharing).
 [JSONP](http://en.wikipedia.org/wiki/JSONP) is also supported by specifying the `callback` query parameter. For GET requests you may use either JSONP or CORS. POST requests require the use of CORS.
 
-### Authenticated APIs
+## Authenticated APIs
 Some APIs require authentication. These APIs must be called using CORS. **For security purposes, authenticated APIs are restricted to specific origins.** If you need to use the authenticated APIs from your client side (JavaScript) applications, you need to message us to whitelist your domain name.
 
 # API usage rules
 Using the VocaDB is free, regardless of your purpose. However, we ask that if you're making a large number of requests to our API you'd consider the strain you're causing on the server, as well as the time and effort spent by those people who maintain the database. Therefore, please consider caching the responses on your side so that you don't need to request the same data repeatedly. It would also be nice if you could use a custom user agent string so that we can easily identify the source of traffic. Finally, you could consider mentioning on your site that you're getting the information from our site. Excessive number of queries (thousands per day) without a prior permission will be considered a denial of service attack and may cause your IP to be banned from using the API.
 
-## Commonly used parameters
+# Commonly used parameters
   * lang: content language preference (possible values are Default, Japanese, Romaji, English).
   * start: first entry index, starting from 0 (defaults to 0)
   * maxEntries: number of entries to return (defaults to 10, maximum value depends on the type of request).
@@ -40,5 +40,5 @@ The `DefaultName` and `DefaultNameLanguage` fields are provided for all root ent
 
 For more information about the names and translations on VocaDB, see the [blog entry](http://blog.vocadb.net/names-and-translations-on-vocadb/).
 
-## Deprecation notice
+# Deprecation notice
 For backwards compatibility, the `AdditionalNames` field is populated when a language option is specified, but this field is intended to be made completely optional, and would be available only when the AdditionalNames field parameter is specified. This means, if you need the `AdditionalNames` field, you should always request it by specifying the optional field.
