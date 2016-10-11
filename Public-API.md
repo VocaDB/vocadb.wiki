@@ -1,7 +1,9 @@
 # Overview
 VocaDB provides a public API for accessing artist, album and song information.
 
-Endpoint for the most recent version of the API is `https://vocadb.net/api/`. The API can be used with or without SSL (HTTPS), but SSL is recommended.
+Endpoint for the most recent version of the API is `https://vocadb.net/api/`. 
+
+The API can be used with or without SSL (HTTPS), but SSL is recommended. Some authenticated APIs are available using SSL only.
 
 The API supports XML and JSON. The response format is determined by the HTTP "Accept" header.
 
