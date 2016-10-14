@@ -1,6 +1,8 @@
 # Terms
 * Path: URL without the query, for example /api/albums
 * Query: Query parameters in the URL, for example ?name=Miku
+* Safe: call does not change state
+* Idempotent: multiple calls have the same results (the state is replaced, not appended)
 
 # Routes
 * Resource names are plural, for example /api/albums
@@ -16,15 +18,21 @@
 * For example GET /api/songs?query=Miku, GET /api/songs/3939/comments
 
 ## POST
-* For creating or updating a resource when the URL is points to a collection or parent resource. Most commonly used for creating.
+* For creating or updating a resource when the URL is points to a collection or parent resource. 
+* Most commonly used for creating.
+* POST calls are not safe (they modify data), and generally not idempotent (multiple calls to the same URL yield different outcomes).
+* POST to collection appends new items to the collection.
 * Content in the body, even if just a single parameter.
 * Query parameters may be used to control the resource to be updated.
 * For example POST /api/tags, POST /api/users/{id}/profileComments
 
 ## PUT
-* PUT is for creating or updating (replacing) a resource when the URL identifies the resource to be created/updated. Most commonly used for updating.
-* Generally replaces the whole resource. PATCH will be used for partial updates. Collections can be filtered using query parameters.
-* TODO
+* PUT is for creating or updating (replacing) a resource when the URL identifies the resource to be created/updated. 
+* Most commonly used for updating.
+* PUT calls are not safe (they modify data), but they are idempotent (multiple calls with the same content have no effect).
+* By default, PUT to collection replaces the whole collection. Collections can be filtered using query parameters, so that only some items are replaced.
+* Generally replaces the whole resource. PATCH will be used for partial updates. 
+* TODO: examples
 
 ## DELETE
 * For deleting resources.
