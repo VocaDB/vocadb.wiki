@@ -18,6 +18,7 @@
 * For example:
  * GET /api/songs?query=Miku (find songs by name)
  * GET /api/songs/3939/comments (get song comments)
+ * GET /api/albums/3939/tags (get tags assigned to album)
 
 ## POST
 * For creating or updating a resource when the URL is points to a collection or parent resource. 
@@ -27,8 +28,8 @@
 * Content in the body, even if just a single parameter.
 * Query parameters may be used to filter collection or otherwise control how the resource is to be updated.
 * For example:
- * POST /api/tags (creates a new tag)
- * POST /api/users/{id}/profileComments (creates a new profile comment)
+ * POST /api/tags (create a new tag)
+ * POST /api/users/{id}/profileComments (create a new profile comment)
  * POST /api/users/current/songTags/3939 (current user adds tags to song)
 
 ## PUT
@@ -38,13 +39,13 @@
 * By default, PUT to collection replaces the whole collection. Collections can be filtered using query parameters, so that only some items are replaced.
 * Generally replaces the whole resource. PATCH will be used for partial updates. 
 * For example:
- * PUT /api/users/current/songTags/3939 (replaces tags assigned to song by the current user).
+ * PUT /api/users/current/songTags/3939 (replace tags assigned to song by the current user).
 
 ## DELETE
 * For deleting resources.
 * For example:
- * DELETE /api/artists/{artistId} (deletes an artist) 
- * DELETE /api/users/profileComments/{commentId} (deletes a profile comment). Note: user ID is not needed because the comment is uniquely identified by commentId.
+ * DELETE /api/artists/{artistId} (delete an artist) 
+ * DELETE /api/users/profileComments/{commentId} (delete a profile comment). Note: user ID is not needed because the comment is uniquely identified by commentId.
 
 ## PATCH
 * For partial updates, when only the changed properties are provided. Currently not used.
