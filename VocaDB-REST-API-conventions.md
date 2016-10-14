@@ -15,7 +15,9 @@
 * For reading a resource.
 * Safe and idempotent (does not modify data).
 * No body, all parameters in query.
-* For example GET /api/songs?query=Miku, GET /api/songs/3939/comments
+* For example:
+ * GET /api/songs?query=Miku (find songs by name)
+ * GET /api/songs/3939/comments (get song comments)
 
 ## POST
 * For creating or updating a resource when the URL is points to a collection or parent resource. 
@@ -30,8 +32,8 @@
  * POST /api/users/current/songTags/3939 (current user adds tags to song)
 
 ## PUT
-* PUT is for creating or updating (replacing) a resource when the URL identifies the resource to be created/updated. 
-* Most commonly used for updating.
+* PUT is for creating or replacing (updating) a resource when the URL identifies the resource to be created/updated. 
+* Most commonly used for replacing.
 * PUT calls are not safe (they modify data), but they are idempotent (multiple calls with the same content have no effect).
 * By default, PUT to collection replaces the whole collection. Collections can be filtered using query parameters, so that only some items are replaced.
 * Generally replaces the whole resource. PATCH will be used for partial updates. 
@@ -45,4 +47,4 @@
  * DELETE /api/users/profileComments/{commentId} (deletes a profile comment). Note: user ID is not needed because the comment is uniquely identified by commentId.
 
 ## PATCH
-* For partial updates. Currently not used.
+* For partial updates, when only the changed properties are provided. Currently not used.
