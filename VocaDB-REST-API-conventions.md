@@ -40,7 +40,9 @@
 
 ## DELETE
 * For deleting resources.
-* For example DELETE /api/artists/{artistId}, DELETE /api/users/{id}/profileComments/{commentId}
+* For example:
+ * DELETE /api/artists/{artistId} (deletes an artist) 
+ * DELETE /api/users/profileComments/{commentId} (deletes a profile comment). Note: user ID is not needed because the comment is uniquely identified by commentId.
 
 ## PATCH
 * For partial updates. Currently not used.
