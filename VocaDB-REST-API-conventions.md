@@ -1,18 +1,23 @@
+# Terms
+* Path: URL without the query, for example /api/albums
+* Query: Query parameters in the URL, for example ?name=Miku
+
 # Routes
 * Resources are plural, for example /api/albums
-* Multiple word names use pascalCase, for example /api/releaseEventSeries and /api/users/profileComments
+* Names with multiple words use pascalCase, for example /api/releaseEventSeries and /api/users/profileComments
 * Generally as stateless as possible, with the exception of logged in user, for example /api/users/current
+* Resources are primarily identified by their unique ID which is an integer. However, child resources might be identified by multiple components of the path. For example, /api/users/{id}/ratedSongs/{songId} identifies user's rating for a specific song (the identifier consists of user ID and song ID).
 
 # Verbs
 ## GET
-* GET is for reading a resource.
+* For reading a resource.
 * Safe and idempotent (does not modify data).
 * No body, all parameters in query.
-* For example GET /api/songs?query=Miku
+* For example GET /api/songs?query=Miku, GET /api/songs/3939/comments
 
 ## POST
-* POST is for creating or updating resources when the URL is points to a collection or parent resource. Most commonly used for creating.
-* Content in body, even if just a single parameter.
+* For creating or updating a resource when the URL is points to a collection or parent resource. Most commonly used for creating.
+* Content in the body, even if just a single parameter.
 * Query parameters may be used to control the resource to be updated.
 * For example POST /api/tags, POST /api/users/{id}/profileComments
 
