@@ -1,4 +1,5 @@
 # Routes
+* Resources are plural, for example /api/albums
 * Use pascalCase, for example /api/releaseEventSeries and /api/users/profileComments
 * Generally as stateless as possible, with the exception of logged in user, for example /api/users/current
 
