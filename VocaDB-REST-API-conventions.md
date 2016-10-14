@@ -10,7 +10,7 @@ Almost none of the methods in the VocaDB API are completely idempotent. Versioni
 * New archived version is created
 * Modification date is updated
 
-However, the resource itself is replaced every time.
+However, we consider the operation idempotent if the resource itself is replaced every time and not appended.
 
 # Routes
 * Resource names are plural, for example /api/albums
