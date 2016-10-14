@@ -24,7 +24,7 @@
 * POST to collection appends new items to the collection.
 * Content in the body, even if just a single parameter.
 * Query parameters may be used to filter collection or otherwise control how the resource is to be updated.
-* For example
+* For example:
  * POST /api/tags (creates a new tag)
  * POST /api/users/{id}/profileComments (creates a new profile comment)
  * POST /api/users/current/songTags/3939 (current user adds tags to song)
@@ -35,7 +35,8 @@
 * PUT calls are not safe (they modify data), but they are idempotent (multiple calls with the same content have no effect).
 * By default, PUT to collection replaces the whole collection. Collections can be filtered using query parameters, so that only some items are replaced.
 * Generally replaces the whole resource. PATCH will be used for partial updates. 
-* PUT /api/users/current/songTags/3939 (replaces tags assigned to song by the current user).
+* For example:
+ * PUT /api/users/current/songTags/3939 (replaces tags assigned to song by the current user).
 
 ## DELETE
 * For deleting resources.
