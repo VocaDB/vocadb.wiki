@@ -11,13 +11,13 @@
 * For example GET /api/songs?query=Miku
 
 ## POST
-* POST is for creating or updating resources when the URL is points to a collection. Most commonly used for creating.
+* POST is for creating or updating resources when the URL is points to a collection or parent resource. Most commonly used for creating.
 * Content in body, even if just a single parameter.
 * URL parameters may be used to control the resource to be updated.
 * For example POST /api/tags, POST /api/users/{id}/profileComments
 
 ## PUT
-* PUT is for creating or updating when the URL has the ID of the resource to be created/updated. Most commonly used for updating/replacing.
+* PUT is for creating or updating a resource when the URL identifies the resource to be created/updated. Most commonly used for updating/replacing.
 * TODO
 
 ## DELETE
