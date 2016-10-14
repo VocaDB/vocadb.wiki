@@ -22,7 +22,8 @@
 * For example POST /api/tags, POST /api/users/{id}/profileComments
 
 ## PUT
-* PUT is for creating or updating a resource when the URL identifies the resource to be created/updated. Most commonly used for updating/replacing.
+* PUT is for creating or updating (replacing) a resource when the URL identifies the resource to be created/updated. Most commonly used for updating.
+* Generally replaces the whole resource. PATCH will be used for partial updates. Collections can be filtered using query parameters.
 * TODO
 
 ## DELETE
