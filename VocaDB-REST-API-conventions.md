@@ -24,7 +24,10 @@
 * POST to collection appends new items to the collection.
 * Content in the body, even if just a single parameter.
 * Query parameters may be used to filter collection or otherwise control how the resource is to be updated.
-* For example POST /api/tags, POST /api/users/{id}/profileComments
+* For example
+ * POST /api/tags (creates a new tag)
+ * POST /api/songs/3939/tags (adds tags to song)
+ * POST /api/users/{id}/profileComments (creates a new profile comment)
 
 ## PUT
 * PUT is for creating or updating (replacing) a resource when the URL identifies the resource to be created/updated. 
