@@ -18,7 +18,8 @@
 * For example:
  * GET /api/songs?query=Miku (find songs by name)
  * GET /api/songs/3939/comments (get song comments)
- * GET /api/albums/3939/tags (get tags assigned to album)
+ * GET /api/album/3939/tracks (get album tracks)
+ * GET /api/users/current/songTags/3939 (get tags assigned to album by the current user).
 
 ## POST
 * For creating or updating a resource when the URL is points to a collection or parent resource. 
