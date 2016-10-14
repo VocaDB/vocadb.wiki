@@ -3,7 +3,14 @@
 * Query: Query parameters in the URL, for example ?name=Miku
 * Safe: call does not change state
 * Idempotent: multiple calls have the same results (the state is replaced, not appended)
- * Note: almost none of the methods in the API are completely idempotent. Versioning information changes even if no changes are made to the resource: version number is incremented and new archived version is created.
+
+## Note about idempotency
+Almost none of the methods in the VocaDB API are completely idempotent. Versioning information changes even if no changes are made to the resource
+* Version number is incremented
+* New archived version is created
+* Modification date is updated
+
+However, the resource itself is replaced every time.
 
 # Routes
 * Resource names are plural, for example /api/albums
