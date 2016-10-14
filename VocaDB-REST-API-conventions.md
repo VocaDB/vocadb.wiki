@@ -12,6 +12,8 @@ Almost none of the methods in the VocaDB API are completely idempotent. Versioni
 
 However, we consider the operation idempotent if the resource itself is replaced every time and not appended.
 
+This means the idempotency in the VocaDB API is not "true" idempotency, but for practical purposes, we consider the operations idempotent.
+
 # Routes
 * Resource names are plural, for example /api/albums
 * Names with multiple words use pascalCase, for example /api/releaseEventSeries and /api/users/profileComments
