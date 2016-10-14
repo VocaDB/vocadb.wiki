@@ -32,8 +32,8 @@ This means the idempotency in the VocaDB API is not "true" idempotency, but for 
  * GET /api/users/current/songTags/3939 (get tags assigned to album by the current user).
 
 ## POST
-* For creating or updating a resource when the URL is points to a collection or parent resource. 
-* Most commonly used for creating.
+* For creating or updating a resource when the URL is points to a collection or parent resource and the server determines the ID (which is the case when creating most resources on VocaDB).
+* Mostly commonly used for creating resources.
 * POST calls are not safe (they modify data), and generally not idempotent (multiple calls to the same URL yield different outcomes).
 * POST to collection appends new items to the collection.
 * Content in the body, even if just a single parameter.
@@ -44,8 +44,8 @@ This means the idempotency in the VocaDB API is not "true" idempotency, but for 
  * POST /api/users/current/songTags/3939 (current user adds tags to song)
 
 ## PUT
-* PUT is for creating or replacing (updating) a resource when the URL identifies the resource to be created/updated. 
-* Most commonly used for replacing.
+* PUT is for creating or replacing (updating) a resource when the client identifies the resource to be created/updated in the URL. 
+* Mostly used for replacing resources.
 * PUT calls are not safe (they modify data), but they are idempotent (multiple calls with the same content have no effect).
 * By default, PUT to collection replaces the whole collection. Collections can be filtered using query parameters, so that only some items are replaced.
 * Generally replaces the whole resource. PATCH will be used for partial updates. 
