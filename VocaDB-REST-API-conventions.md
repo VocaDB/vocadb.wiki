@@ -37,6 +37,7 @@
 * PUT is for creating or replacing (updating) a resource when the URL identifies the resource to be created/updated. 
 * Most commonly used for replacing.
 * PUT calls are not safe (they modify data), but they are idempotent (multiple calls with the same content have no effect).
+ * Versioning information changes even if no changes are made to the resource: version number is incremented and new archived version is created.
 * By default, PUT to collection replaces the whole collection. Collections can be filtered using query parameters, so that only some items are replaced.
 * Generally replaces the whole resource. PATCH will be used for partial updates. 
 * For example:
