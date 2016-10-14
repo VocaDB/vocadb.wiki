@@ -23,7 +23,7 @@
 * POST calls are not safe (they modify data), and generally not idempotent (multiple calls to the same URL yield different outcomes).
 * POST to collection appends new items to the collection.
 * Content in the body, even if just a single parameter.
-* Query parameters may be used to control the resource to be updated.
+* Query parameters may be used to filter collection or otherwise control how the resource is to be updated.
 * For example POST /api/tags, POST /api/users/{id}/profileComments
 
 ## PUT
