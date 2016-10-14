@@ -1,19 +1,19 @@
 # Routes
 * Resources are plural, for example /api/albums
-* Use pascalCase, for example /api/releaseEventSeries and /api/users/profileComments
+* Multiple word names use pascalCase, for example /api/releaseEventSeries and /api/users/profileComments
 * Generally as stateless as possible, with the exception of logged in user, for example /api/users/current
 
 # Verbs
 ## GET
 * GET is for reading a resource.
 * Safe and idempotent (does not modify data).
-* No body, all parameters in URL.
+* No body, all parameters in query.
 * For example GET /api/songs?query=Miku
 
 ## POST
 * POST is for creating or updating resources when the URL is points to a collection or parent resource. Most commonly used for creating.
 * Content in body, even if just a single parameter.
-* URL parameters may be used to control the resource to be updated.
+* Query parameters may be used to control the resource to be updated.
 * For example POST /api/tags, POST /api/users/{id}/profileComments
 
 ## PUT
