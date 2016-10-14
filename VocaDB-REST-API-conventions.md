@@ -60,3 +60,7 @@ This means the idempotency in the VocaDB API is not "true" idempotency, but for 
 
 ## PATCH
 * For partial updates, when only the changed properties are provided. Currently not used.
+
+# References
+* https://www.asp.net/web-api/overview/older-versions/creating-a-web-api-that-supports-crud-operations
+* https://www.infoq.com/articles/designing-restful-http-apps-roth
