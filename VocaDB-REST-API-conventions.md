@@ -5,14 +5,15 @@
 * Idempotent: multiple calls have the same results (the state is replaced, not appended)
 
 ## Note about idempotency
-Almost none of the methods in the VocaDB API are completely idempotent. Versioning information changes even if no changes are made to the resource
+Almost none of the methods in the VocaDB API are truly idempotent. Versioning information changes even if no changes are made to the resource
 * Version number is incremented
 * New archived version is created
+* Activity feed entry is created
 * Modification date is updated
 
 However, we consider the operation idempotent if the resource itself is replaced every time and not appended.
 
-This means the idempotency in the VocaDB API is not "true" idempotency, but for practical purposes, we consider the operations idempotent.
+This means the idempotency in the VocaDB API is not "true" idempotency because it has side effects, but for practical purposes, we consider the operations idempotent.
 
 # Routes
 * Resource names are plural, for example /api/albums
