@@ -63,4 +63,5 @@ This means the idempotency in the VocaDB API is not "true" idempotency, but for 
 
 # References
 * https://www.asp.net/web-api/overview/older-versions/creating-a-web-api-that-supports-crud-operations
+* http://restcookbook.com/HTTP%20Methods/put-vs-post/
 * https://www.infoq.com/articles/designing-restful-http-apps-roth
