@@ -17,7 +17,7 @@ This means the idempotency in the VocaDB API is not "true" idempotency because i
 
 # Routes
 * Resource names are plural, for example /api/albums
-* Names with multiple words use pascalCase, for example /api/releaseEventSeries and /api/users/profileComments
+* Names with multiple words use camelCase, for example /api/releaseEventSeries and /api/users/profileComments
 * Generally as stateless as possible, with the exception of logged in user, for example /api/users/current
 * Resources are primarily identified by their unique ID which is an integer. However, child resources might be identified by multiple components of the path. For example, /api/users/{id}/ratedSongs/{songId} identifies user's rating for a specific song (the identifier consists of user ID and song ID).
 
