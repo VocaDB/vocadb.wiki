@@ -1,15 +1,18 @@
 * Moderators: riipah, Shiroizu, monds, kyllakivi, dd, faerimagic (inactive)
-** Promotes users to trusted
-** Maintains tag mappings (nico tag -> VocaDB tag)
+  * Promotes users to trusted
+  * Maintains tag mappings (nico tag -> VocaDB tag)
 * VocaDB wiki: riipah
-** Manages guidelines
-** Planning of guidelines
+  * Manages guidelines
+  * Planning of guidelines
 * Facebook: riipah + 1 other person
-** Posts about new features (riipah)
-** Song posts
+  * Posts about new features (riipah)
+  * Song posts
 * Twitter: riipah
-** Posts about new features
+  * Posts about new features
 * VocaDB support email group: riipah, Shiroizu, zazuge (inactive)
+* Blog: riipah
+  * Site news, announcements
 * GitHub: riipah
-** Technical documentation
-** Development, technical planning
+  * Technical documentation
+  * Development, technical planning
+* Server management: riipah
