@@ -20,3 +20,4 @@
   * Development, technical planning
   * Responding to requests on the issues list
 * Server management: riipah
+  * Server security, upgrades, backups
