@@ -1,6 +1,7 @@
 * Moderators: riipah, Shiroizu, monds, kyllakivi, dd, faerimagic (inactive)
   * Promotes users to trusted
   * Maintains tag mappings (nico tag -> VocaDB tag)
+  * Makes sure guidelines are followed (or suggests new guidelines)
 * VocaDB wiki: riipah
   * Manages guidelines
   * Planning of guidelines
@@ -12,7 +13,9 @@
 * VocaDB support email group: riipah, Shiroizu, zazuge (inactive)
 * Blog: riipah
   * Site news, announcements
+* Patreon page: riipah
 * GitHub: riipah
   * Technical documentation
   * Development, technical planning
+  * Responding to requests on the issues list
 * Server management: riipah
