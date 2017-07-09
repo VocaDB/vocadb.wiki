@@ -11,8 +11,9 @@
 * Twitter: riipah
   * Posts about new features
 * VocaDB support email group: riipah, Shiroizu, zazuge (inactive)
-* Blog: riipah
-  * Site news, announcements
+* Blog:
+  * Hosting: Javier@VNN
+  * Site news, announcements: riipah
 * Patreon page: riipah
 * GitHub: riipah
   * Technical documentation
