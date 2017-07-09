@@ -8,13 +8,16 @@
 * Facebook: riipah + 1 other person
   * Posts about new features (riipah)
   * Song posts
+  * Responding to messages for the page
 * Twitter: riipah
   * Posts about new features
+  * Responding to tweets regarding the site
 * VocaDB support email group: riipah, Shiroizu, zazuge (inactive)
 * Blog:
   * Hosting: Javier@VNN
   * Site news, announcements: riipah
 * Patreon page: riipah
+* Promotion: riipah, monds (VNN)
 * GitHub: riipah
   * Technical documentation
   * Development, technical planning
