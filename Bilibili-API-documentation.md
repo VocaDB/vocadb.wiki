@@ -18,6 +18,7 @@ Freely translated and interpreted from http://docs.bilibili.tv/wiki/%E5%88%86%E7
 
 # Video info request
 Endpoint: /view
+Format: XML
 
 ## Parameters
 * id: video ID without the "av" prefix, for example 850424
