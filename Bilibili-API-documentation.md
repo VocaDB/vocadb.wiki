@@ -75,6 +75,55 @@ Endpoint: /view (XML or JSON)
 </info>
 ```
 
+## Example response (JSON)
+```json
+{
+    "tid": 30,
+    "typename": "VOCALOID\u00b7UTAU",
+    "arctype": "Original",
+    "play": 1470646,
+    "review": 96258,
+    "video_review": 53979,
+    "favorites": 110625,
+    "title": "\u3010\u4e50\u6b63\u7eeb\u539f\u521b\u3011\u4e16\u672b\u6b4c\u8005\u3010PV\u4ed8\/COSMOS\u2161\u3011",
+    "allow_bp": 0,
+    "allow_feed": 0,
+    "allow_download": 1,
+    "description": "\u81ea\u5236\n\u3010\u8bcd\u66f2\uff1aCOP\/\u7ed8\uff1a\u552fTu\/\u5f71\uff1asaiqomo\/logo\uff1a\u5c11\u5e74\u83ab\u7136\u3001\u5b9e\u62cd\u7d20\u6750\uff1a\u83ab\u96ea \u51b0\u9547\u751c\u8c46\u6d46\/\u538b\u5236\uff1aZHider\u3011\n\u4e16\u672b\u6b4c\u8005\u7cfb\u5217\uff0c\u90e8\u5206\u7cfb\u5217\u66f2\uff1a\u300a\u4e16\u672b\u79ef\u96e8\u4e91\u300bav1579079 \uff0c\u300a\u56de\u97f3\u300bav2711298 \uff0c\u300ahello&amp;bye\uff0cdays\u300bav3402945\n\u5177\u4f53\u8d70\u8bc4\u8bba\u533a\u3002",
+    "tag": null,
+    "pic": "https:\/\/i2.hdslb.com\/bfs\/archive\/8b7dfa54e4cb68dc0815bb95cfcba9a3433a9119.jpg",
+    "author": "COPY",
+    "mid": 396194,
+    "face": "https:\/\/i0.hdslb.com\/bfs\/face\/24209be1f47fd2e843dd7b0b42581ea118f49d1c.jpg",
+    "pages": 1,
+    "instant_server": "chat.bilibili.com",
+    "created": 1472134541,
+    "created_at": "2016-08-25 22:15",
+    "credit": "--",
+    "coins": 82418,
+    "spid": null,
+    "src": "c",
+    "cid": 35302832,
+    "partname": "",
+    "part": "",
+    "from": "vupload",
+    "type": "vupload",
+    "vid": "vupload_35302832",
+    "offsite": "http:\/\/share.acg.tv\/flash.swf?aid=6009789&page=1",
+    "list": [
+        {
+            "page": 1,
+            "type": "vupload",
+            "part": "1",
+            "cid": 35302832,
+            "weblink": "",
+            "vid": "",
+            "has_alias": false
+        }
+    ]
+}
+```
+
 ## Response contents
 * play: number of views
 * review: number of comments
