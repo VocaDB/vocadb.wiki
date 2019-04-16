@@ -24,7 +24,7 @@ Format: XML
 * id: video ID without the "av" prefix, for example 850424
 * page: page number
 
-## Example response
+## Example response (XML)
 ```xml
 <info>
   <tid>30</tid>
