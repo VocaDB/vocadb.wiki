@@ -17,8 +17,7 @@ Freely translated and interpreted from http://docs.bilibili.tv/wiki/%E5%88%86%E7
 * access_key: user authorization key, most likely for user account specific actions (not required for public calls)
 
 # Video info request
-Endpoint: /view
-Format: XML
+Endpoint: /view (XML or JSON)
 
 ## Parameters
 * id: video ID without the "av" prefix, for example 850424
