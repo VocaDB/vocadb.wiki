@@ -138,3 +138,38 @@ Endpoint: /view (XML or JSON)
 * cid: comments ID (http://comment.bilibili.tv/ <cid>. xml)
 * offsite: URL to the offsite (embeddable) player
 * create_at: when the video was uploaded
+
+# Player request
+Endpoint: https://api.bilibili.com/x/player/pagelist (JSON)
+
+Public, does not require authentication.
+
+Most importantly, this endpoint can be used to get video duration.
+
+## Parameters
+* aid: Video ID without av prefix, for example 6009789.
+
+## Example response
+```json
+{
+  "code": 0,
+  "message": "0",
+  "ttl": 1,
+  "data": [
+    {
+      "cid": 35302832,
+      "page": 1,
+      "from": "vupload",
+      "part": "",
+      "duration": 363,
+      "vid": "",
+      "weblink": "",
+      "dimension": {
+        "width": 1280,
+        "height": 568,
+        "rotate": 0
+      }
+    }
+  ]
+}
+```
