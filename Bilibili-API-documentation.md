@@ -17,7 +17,11 @@ Freely translated and interpreted from http://docs.bilibili.tv/wiki/%E5%88%86%E7
 * access_key: user authorization key, most likely for user account specific actions (not required for public calls)
 
 # Video info request
-Endpoint: /view (XML or JSON)
+* Endpoint: /view
+* Response format: XML or JSON
+* Authentication required: Yes
+
+This endpoint returns most of the video information, except duration (see below).
 
 ## Parameters
 * id: video ID without the "av" prefix, for example 850424
@@ -140,9 +144,9 @@ Endpoint: /view (XML or JSON)
 * create_at: when the video was uploaded
 
 # Player request
-Endpoint: https://api.bilibili.com/x/player/pagelist (JSON)
-
-Public, does not require authentication.
+* Endpoint: https://api.bilibili.com/x/player/pagelist
+* Response format: JSON
+* Authentication required: No
 
 Most importantly, this endpoint can be used to get video duration.
 
