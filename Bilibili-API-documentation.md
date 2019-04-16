@@ -30,42 +30,44 @@ Format: XML
   <tid>30</tid>
   <typename>VOCALOID·UTAU</typename>
   <arctype>Original</arctype>
-  <play>61656</play>
-  <review>1574</review>
-  <video_review>646</video_review>
-  <favorites>3831</favorites>
-  <title>【苍穹试听曲】D!slodge【五维介质】</title>
+  <play>1470634</play>
+  <review>96258</review>
+  <video_review>53979</video_review>
+  <favorites>110625</favorites>
+  <title>【乐正绫原创】世末歌者【PV付/COSMOSⅡ】</title>
   <allow_bp>0</allow_bp>
   <allow_feed>0</allow_feed>
   <allow_download>1</allow_download>
-  <description>此曲将收录于星尘海伊苍穹三人专辑『天方夜谭Fairyland』。
-号外！【五维介质2019官方公式服挂件】正在欢脱预售中(｡･◁･｡)ノ✡→http://t.cn/Ec5XmdA</description>
+  <description>自制
+【词曲：COP/绘：唯Tu/影：saiqomo/logo：少年莫然、实拍素材：莫雪 冰镇甜豆浆/压制：ZHider】
+世末歌者系列，部分系列曲：《世末积雨云》av1579079 ，《回音》av2711298 ，《hello&amp;amp;amp;bye，days》av3402945
+具体走评论区。</description>
   <tag></tag>
-  <pic>https://i1.hdslb.com/bfs/archive/afaf0bb6ba422cda438fb87f879b99e351196871.jpg</pic>
-  <author>星尘Official</author>
-  <mid>15817819</mid>
-  <face>https://i0.hdslb.com/bfs/face/72c674676e7c897227b06968b095896b0e0d1062.jpg</face>
+  <pic>https://i2.hdslb.com/bfs/archive/8b7dfa54e4cb68dc0815bb95cfcba9a3433a9119.jpg</pic>
+  <author>COPY</author>
+  <mid>396194</mid>
+  <face>https://i0.hdslb.com/bfs/face/24209be1f47fd2e843dd7b0b42581ea118f49d1c.jpg</face>
   <pages>1</pages>
   <instant_server>chat.bilibili.com</instant_server>
-  <created>1549469122</created>
-  <created_at>2019-02-07 00:05</created_at>
+  <created>1472134541</created>
+  <created_at>2016-08-25 22:15</created_at>
   <credit>--</credit>
-  <coins>2710</coins>
+  <coins>82418</coins>
   <spid></spid>
   <src>c</src>
-  <cid>75069275</cid>
-  <partname>dis_x264</partname>
-  <part>dis_x264</part>
+  <cid>35302832</cid>
+  <partname></partname>
+  <part></part>
   <from>vupload</from>
   <type>vupload</type>
-  <vid>vupload_75069275</vid>
-  <offsite>http://share.acg.tv/flash.swf?aid=42807096&amp;amp;page=1</offsite>
+  <vid>vupload_35302832</vid>
+  <offsite>http://share.acg.tv/flash.swf?aid=6009789&amp;amp;page=1</offsite>
   <list>
     <data>
       <page>1</page>
       <type>vupload</type>
-      <part>dis_x264</part>
-      <cid>75069275</cid>
+      <part>1</part>
+      <cid>35302832</cid>
       <weblink></weblink>
       <vid></vid>
       <has_alias></has_alias>
