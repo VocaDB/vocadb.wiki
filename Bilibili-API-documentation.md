@@ -12,7 +12,7 @@ Freely translated and interpreted from http://docs.bilibili.tv/wiki/%E5%88%86%E7
 # Common request parameters
 * type (xml, json, jsonp): request type (default is json)
 * appkey (required): application key
-* sign (required): request digital signature. MD5 hash of the parameters joined together.
+* sign (required?): request digital signature. MD5 hash of the parameters joined together.
 * callback: callback for JSONP request
 * access_key: user authorization key, most likely for user account specific actions (not required for public calls)
 
