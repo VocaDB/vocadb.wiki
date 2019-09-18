@@ -43,3 +43,7 @@ Additionally, a comma-separated list of the other names can be provided in the o
 The `DefaultName` and `DefaultNameLanguage` fields are provided for all root entities, but not necessarily for all child entities.
 
 For more information about the names and translations on VocaDB, see the [blog entry](http://blog.vocadb.net/names-and-translations-on-vocadb/).
+
+# Examples
+
+[Services that make use of VocaDB APIs](http://wiki.vocadb.net/wiki/37/services-that-make-use-of-vocadb-apis).
