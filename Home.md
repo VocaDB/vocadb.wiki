@@ -12,8 +12,4 @@ We have a [comprehensive web API](https://github.com/VocaDB/vocadb/wiki/Public-A
 
 ## How to contribute
 
-Take a look at the code and [instructions for setting up the development environment](https://github.com/VocaDB/vocadb/wiki/VocaDB-development-environment).
-
-Any bugs and change requests are to be reported here, on the issues tab. 
-If you think you could help, take a look at the list of reported issues, 
-create a fork and you can fix it there and create a pull request back to the main repository.
+Please see our [contribution guidelines](https://github.com/VocaDB/vocadb/blob/master/CONTRIBUTING.md)
