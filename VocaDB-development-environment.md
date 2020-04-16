@@ -4,7 +4,10 @@
 * Microsoft SQL Server 2012 or newer (can be made to run on 2010 with some code changes). SQL Server 2012 SP2 or newer recommended. SQL Server Express and LocalDB should work too.
 * Visual Studio 2019 (free Community version is enough).
   * ASP.NET web development and .NET Core workloads.
-* IIS or IIS Express. Windows Communication Foundation (WCF) feature needs to be enabled.
+* IIS or IIS Express. 
+  * Windows Communication Foundation (WCF) feature needs to be enabled.
+  * Static files support.
+  * ASP.NET 4.x.
 * .NET Framework 4.8.
 
 # Formatting
