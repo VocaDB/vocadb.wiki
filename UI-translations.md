@@ -1,4 +1,3 @@
-# UI translations
 NOTE: Do not confuse with [content translations](https://github.com/VocaDB/vocadb/wiki/VocaDB-content-translations-2.0)!
 
 If you know multiple languages, you can contribute to VocaDB by translating user interfaces.
