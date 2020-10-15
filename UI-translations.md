@@ -43,3 +43,6 @@ The outcome looks like this:
 
 ## Create a pull request
 See [Creating a pull request](https://docs.github.com/en/free-pro-team@latest/desktop/contributing-and-collaborating-using-github-desktop/creating-an-issue-or-pull-request#creating-a-pull-request).
+
+## See also
+[Translating VocaDB](https://wiki.vocadb.net/wiki/10/translating-vocadb)
