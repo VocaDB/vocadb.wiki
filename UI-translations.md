@@ -9,7 +9,7 @@ See [Installing and authenticating to GitHub Desktop](https://docs.github.com/en
 See [Cloning and forking repositories from GitHub Desktop](https://docs.github.com/en/free-pro-team@latest/desktop/contributing-and-collaborating-using-github-desktop/cloning-and-forking-repositories-from-github-desktop).
 
 ## Install Visual Studio
-You need to install Visual Studio on your PC to edit resources files. If you know how to edit resources files without Visual Studio, please update this documentation!
+You need to install Visual Studio on your PC to edit resources files. If you want to edit resources files without Visual Studio, see [Translating VocaDB](https://wiki.vocadb.net/wiki/10/translating-vocadb).
 1. [Download Visual Studio](https://visualstudio.microsoft.com/downloads/). (free Community version is enough).
 1. Install the Visual Studio installer.
 1. Choose the "ASP.NET and web development" workload.
