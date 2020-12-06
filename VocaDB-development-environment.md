@@ -9,6 +9,8 @@
   * Static files support.
   * ASP.NET 4.x.
 * .NET Framework 4.8.
+* Node.js v12.18.3
+* NPM 6.14.7
 
 ## Formatting
 Line endings and indentation are configured by [EditorConfig](http://editorconfig.org/). There's a plugin for almost any major IDE/text editor. Please install that plugin before editing the code files.
@@ -59,7 +61,7 @@ Finally, run migrations from the VocaDb.Migrations assembly using FluentMigrator
 
 ## Compiling Assets
 
-To install the dependencies for VocaDBWeb, make sure you are in the VocaDBWeb source code directory and run the following:
+To install the dependencies for VocaDbWeb, make sure you are in the VocaDbWeb source code directory and run the following:
 
     npm install
 
