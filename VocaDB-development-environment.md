@@ -1,4 +1,4 @@
-# Requirements
+## Requirements
 * OS: Windows 10, Windows Server 2012 R2 or newer.
 * RAM: 1GB for the site, 4GB or so for the database.
 * Microsoft SQL Server 2012 or newer (can be made to run on 2010 with some code changes). SQL Server 2012 SP2 or newer recommended. SQL Server Express and LocalDB should work too.
@@ -10,14 +10,14 @@
   * ASP.NET 4.x.
 * .NET Framework 4.8.
 
-# Formatting
+## Formatting
 Line endings and indentation are configured by [EditorConfig](http://editorconfig.org/). There's a plugin for almost any major IDE/text editor. Please install that plugin before editing the code files.
 
-# web.config
+## web.config
 The main web.config refers to additional configuration files which contain sensitive settings such as passwords and connection strings. These files are: appsettings.config, connections.config (connection strings), machinekey.config (can be an empty machinekey element) and smtp.config (for SMTP settings). These configuration files are NOT in the version control because of their sensitive contents. You'll have to create them yourself, with the relevant settings.
 
-## Minimal configuration
-### appsettings.config
+### Minimal configuration
+#### appsettings.config
     <?xml version='1.0' encoding='utf-8'?>
     <appSettings>
 	<add key="ConnectionStringName" value="Local" />
@@ -30,29 +30,47 @@ The main web.config refers to additional configuration files which contain sensi
 	<add key="StaticContentHostSSL" value="http://localhost:39392/vdbstatic" />
     </appSettings>
 
-### connections.config
+#### connections.config
     <?xml version='1.0' encoding='utf-8'?>
     <connectionStrings>
         <!-- Use IIS AppPool -->
         <add name="Local" connectionString="Data Source=.;Initial Catalog=VocaloidSite; Trusted_Connection=True;" />
     </connectionStrings>
 
-### machinekey.config
+#### machinekey.config
     <?xml version='1.0' encoding='utf-8'?>
     <machineKey />
 
-### smtp.config
+#### smtp.config
     <?xml version='1.0' encoding='utf-8'?>
     <smtp />
 
-# Web server (IIS) configuration
+## Web server (IIS) configuration
 Make sure you give write permissions to the web folder for whatever account you're using for running the site (such as your own user account or IIS AppPool (recommended if running in IIS)).
 
 You'll need to enable the DELETE and OPTIONS (for CORS) verbs for IIS/IIS express: see [here](http://geekswithblogs.net/michelotti/archive/2011/05/28/resolve-404-in-iis-express-for-put-and-delete-verbs.aspx) how.
 
-# Database configuration
+## Database configuration
 You'll need to create an empty database, by default called "VocaloidSite", but can be anything. Compatibility level at least SQL Server 2012 (110) and collation anything case insensitive (CI). 
 
 Then download the [schema creation script](http://vocaloid.eu/vocadb/empty-mssql.sql) and run it against that database. 
 
 Finally, run migrations from the VocaDb.Migrations assembly using FluentMigrator.
+
+## Compiling Assets
+
+To install the dependencies for VocaDBWeb, make sure you are in the VocaDBWeb source code directory and run the following:
+
+    npm install
+
+To build everything necessary to access the server in a web browser (CSS, JavaScript), run the following command:
+
+    // Run all Mix tasks...
+    npm run dev
+
+    // Run all Mix tasks and minify output...
+    npm run production
+
+The npm run watch command will continue running in your terminal and watch all relevant files for changes. Webpack will then automatically recompile your assets when it detects a change:
+
+    npm run watch
