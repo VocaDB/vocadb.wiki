@@ -8,14 +8,14 @@ Updates to the existing translations, especially Japanese and Chinese are very w
 ## Overview
 Main parts of the VocaDB user interface are translatable. This guide is for you If you wish to help translating the interface into your language.
 
-Sorry, at the moment there's some manual work involved, and you need some technical expertise. Please contact [me](http://vocadb.net/User/Profile/riipah) if you need help.
+Sorry, at the moment there's some manual work involved, and you need some technical expertise.
 
 ## Editing the resource files
 
 VocaDB user interface is translated with [.resx resource files](https://msdn.microsoft.com/en-us/library/ekyft91f(v=vs.100).aspx). Most of the resources are under these folders:
-[Web\App_GlobalResources](https://github.com/riipah/vocadb/tree/master/VocaDbWeb/App_GlobalResources/), 
-[Web\Resources](https://github.com/riipah/vocadb/tree/master/VocaDbWeb/Resources/) and 
-[Model\Resources](https://github.com/riipah/vocadb/tree/master/VocaDbModel/Resources/) (including subfolders).
+[Web\App_GlobalResources](https://github.com/VocaDB/vocadb/tree/main/VocaDbWeb.Resources/App_GlobalResources), 
+[Web\Resources](https://github.com/VocaDB/vocadb/tree/main/VocaDbWeb.Resources/Resources) and 
+[Model\Resources](https://github.com/VocaDB/vocadb/tree/main/VocaDbModel/Resources) (including subfolders).
 
 Note that you only need to care about the files ending with ".resx" and no other dots in the name. For example AlbumCollectionStatusNames.resx, you **don't** need AlbumCollectionStatusNames.fi.resx or AlbumCollectionStatusNames.Designer.cs.
 
@@ -34,4 +34,3 @@ Editing the files can be done in one of two possible ways.
 ### Downloading the repository (if you're not comfortable with version control)
 * Download the whole [repository](https://github.com/VocaDB/vocadb/) as a .zip file from Github.
 * Copy and rename the resource files as mentioned above, edit the copied files.
-* Send [me](http://vocadb.net/User/Profile/riipah) the edited files somehow. I'll check and apply them.
