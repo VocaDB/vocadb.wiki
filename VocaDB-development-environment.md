@@ -5,10 +5,8 @@
 * Visual Studio 2019 (free Community version is enough).
   * ASP.NET web development and .NET Core workloads.
 * IIS or IIS Express. 
-  * Windows Communication Foundation (WCF) feature needs to be enabled.
   * Static files support.
-  * ASP.NET 4.x.
-* .NET Framework 4.8.
+* .NET 5 SDK.
 * [Node.js](https://nodejs.org/) v12.18.3 (or latest LTS) with NPM.
 
 ## Formatting
