@@ -5,6 +5,9 @@
 * Visual Studio 2019 (free Community version is enough).
   * 16.9 or newer.
   * ASP.NET web development and .NET Core workloads.
+* Visual Studio Code.
+  * [ESLint](https://marketplace.visualstudio.com/items?itemName=dbaeumer.vscode-eslint) by [Dirk Baeumer](https://marketplace.visualstudio.com/publishers/dbaeumer).
+  * [Prettier - Code formatter](https://marketplace.visualstudio.com/items?itemName=esbenp.prettier-vscode) by [Prettier](https://marketplace.visualstudio.com/publishers/esbenp).
 * IIS or IIS Express. 
   * Static files support.
 * .NET 5 SDK.
@@ -56,6 +59,10 @@ You'll need to create an empty database, by default called "VocaloidSite", but c
 Then download the [schema creation script](http://vocaloid.eu/vocadb/empty-mssql.sql) and run it against that database. 
 
 Finally, run migrations from the VocaDb.Migrations assembly using FluentMigrator.
+
+## Visual Studio Code
+
+Open **Settings** from the **Preferences** menu on the **File** menu. Enter `format` into the search box, set **Default Formatter** to **esbenp.prettier-vscode** and enable **Format on Save**.
 
 ## Compiling Assets
 
