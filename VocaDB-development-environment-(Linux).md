@@ -78,7 +78,9 @@ Execute the migration.
 dotnet-fm migrate -p sqlserver -c "Data Source=.;Initial Catalog=VocaloidSite; Trusted_Connection=True;" -a "./bin/Debug/net472/VocaDb.Migrations.dll"
 ```
 
-If you get an error, you may need to install .NET 5 SDK to execute the migration.
+If you encounter an error related to Kerberos, you may need to update the connection string with ```Integrated security=false;```. 
+
+For other errors, you may need to install the .NET 5 SDK to perform the migration.
 
 For more information see [Starting with FluentMigrator](https://fluentmigrator.github.io/articles/quickstart.html?tabs=runner-dotnet-fm).
 
