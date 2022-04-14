@@ -18,12 +18,18 @@ Go to https://code.visualstudio.com/ and download for Linux.
 ## Install .NET 6
 Make sure your system meets the [.NET dependencies and requirements](https://docs.microsoft.com/en-us/dotnet/core/install/linux).
 
-Download [.NET 6.0 SDK](https://dotnet.microsoft.com/download/dotnet/thank-you/sdk-6.0.100-rc.2-linux-x64-binaries). When your download completes, open a terminal and run the following commands.
+Download the [dotnet-install script](https://docs.microsoft.com/en-us/dotnet/core/tools/dotnet-install-script) from https://dot.net/v1/dotnet-install.sh. When your download completes, open a terminal and run the following commands.
 
 ```
-mkdir -p $HOME/dotnet && tar zxf dotnet-sdk-6.0.100-rc.2.21505.57-linux-x64.tar.gz -C $HOME/dotnet
-export DOTNET_ROOT=$HOME/dotnet
-export PATH=$PATH:$HOME/dotnet
+./dotnet-install.sh -c Current
+export DOTNET_ROOT=$HOME/.dotnet
+export PATH=$PATH:$HOME/.dotnet
+```
+
+You can install a specific version by altering the `-c` parameter to indicate the specific version. The following command installs .NET SDK 5.0.
+
+```
+./dotnet-install.sh -c 5.0
 ```
 
 Verify installation by running the `dotnet` command in your terminal.
@@ -59,12 +65,18 @@ GO
 
 Download the [schema creation script](https://vocaloid.eu/vocadb/empty-mssql.sql) and run it against that database.
 
+Example:
+```
+sqlcmd -U login_id -S localhost -d VocaloidSite -i ./empty-mssql.sql
+```
+
 ## Install FluentMigrator
 
 Install the `dotnet-fm` tool.
 
 ```
 dotnet tool install -g FluentMigrator.DotNet.Cli
+export PATH="$PATH:$HOME/.dotnet/tools/"
 ```
 
 ```
@@ -76,6 +88,12 @@ Execute the migration.
 
 ```
 dotnet-fm migrate -p sqlserver -c "Data Source=.;Initial Catalog=VocaloidSite; Trusted_Connection=True;" -a "./bin/Debug/net472/VocaDb.Migrations.dll"
+```
+
+Connection String Example:
+
+```
+"Data Source=localhost;Initial Catalog=VocaloidSite;Integrated Security=False;User Id=userid;Password=password;MultipleActiveResultSets=True;"
 ```
 
 If you encounter an error related to Kerberos, you may need to update the connection string with `Integrated security=false;`. 
@@ -97,4 +115,4 @@ cd ./VocaDbWeb
 dotnet run
 ```
 
-Visit https://localhost:5000.
+Visit http://localhost:5000.
