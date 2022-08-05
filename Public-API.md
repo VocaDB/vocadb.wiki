@@ -5,7 +5,7 @@ Endpoint for the most recent version of the API is `https://vocadb.net/api/`.
 
 HTTPS (encrypted connection) is required.
 
-The API supports XML and JSON. The response format is determined by the HTTP "Accept" header.
+The API supports only JSON, and we no longer support XML and the HTTP "Accept" header.
 
 # Cross-domain support
 The recommended method for cross-domain JavaScript calls is to use [CORS (Cross-origin resource sharing)](http://en.wikipedia.org/wiki/Cross-origin_resource_sharing).
