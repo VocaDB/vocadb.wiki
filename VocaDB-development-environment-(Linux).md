@@ -10,6 +10,7 @@ For more information, see [Download for Linux and Unix](https://git-scm.com/down
 ## Clone the repo
 ```
 git clone https://github.com/VocaDB/vocadb.git
+git submodule update --init
 ```
 
 ## Install Visual Studio Code
