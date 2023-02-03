@@ -113,6 +113,7 @@ See [Compiling Assets](https://github.com/VocaDB/vocadb/wiki/VocaDB-development-
 
 ```
 cd ./VocaDbWeb
+dotnet build
 dotnet run
 ```
 
