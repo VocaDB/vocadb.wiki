@@ -81,7 +81,7 @@ export PATH="$PATH:$HOME/.dotnet/tools/"
 ```
 
 ```
-cd ./VocaDb.Migration
+cd ./VocaDb.Migrations
 dotnet build
 ```
 
