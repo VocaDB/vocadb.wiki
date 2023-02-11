@@ -62,7 +62,7 @@ Assuming you already have a working [docker installation](https://docs.docker.co
 
 Create a `docker-compose.yml` file.
 
-```
+``` yml
 version: '3.9'
 
 services:
