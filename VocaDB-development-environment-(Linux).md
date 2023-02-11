@@ -17,7 +17,7 @@ git submodule update --init
 Go to https://code.visualstudio.com/ and download for Linux.
 
 ## Install .NET 7
-Make sure your system meets the [.NET dependencies and requirements](https://docs.microsoft.com/en-us/dotnet/core/install/linux).
+Make sure your system installed the [.NET dependencies and requirements](https://learn.microsoft.com/en-us/dotnet/core/install/linux-ubuntu#dependencies).
 
 Download the [dotnet-install script](https://docs.microsoft.com/en-us/dotnet/core/tools/dotnet-install-script) from https://dot.net/v1/dotnet-install.sh. When your download completes, open a terminal and run the following commands.
 
@@ -53,11 +53,43 @@ npm --version
 For more information, see [Installing Node.js via package manager](https://nodejs.org/en/download/package-manager/).
 
 ## Install SQL Server
+
+### Native installation 
 See [Installation guidance for SQL Server on Linux](https://docs.microsoft.com/en-us/sql/linux/sql-server-linux-setup?view=sql-server-ver15#platforms).
+
+### Docker
+Create a `docker-compose.yml` file as the following:
+
+```
+version: '3.9'
+
+services:
+  db:
+    image: mcr.microsoft.com/mssql/server:2022-latest
+    container_name: vocadb-dev-db
+    environment:
+      - ACCEPT_EULA=Y
+      - MSSQL_SA_PASSWORD=Y0urV0c@DBStr0ngP@ssw0rd
+    volumes:
+      - ./db:/var/opt/mssql
+      - <your other directory on host>:<some directory in container>
+    ports:
+      - 1433:1433
+    cap_add:
+      - SYS_PTRACE
+    user: 0:0 # currently I don't know how to run without root, so I have to put 0:0 here to run with root
+```
+
+At the directory of the `docker-compose.yml` file, run `docker compose up -d` to bring up the SQL Server. The database content will be persisted in the `./db` directory in the host machine.
+To stop the server, run `docker compose down`.
+
+For more reference on Microsoft SQL Server in Docker, see this [Microsoft reference](https://learn.microsoft.com/en-us/sql/linux/quickstart-install-connect-docker?view=sql-server-linux-ver16&pivots=cs1-bash)
 
 ## Create a new database
 
-Connect to your new SQL Server instance and create a new database named `VocaloidSite`.
+### For native installation
+
+Connect to your new SQL Server instance, and create a new database named `VocaloidSite`.
 
 ```
 CREATE DATABASE VocaloidSite
@@ -69,6 +101,27 @@ Download the [schema creation script](https://vocaloid.eu/vocadb/empty-mssql.sql
 Example:
 ```
 sqlcmd -U login_id -S localhost -d VocaloidSite -i ./empty-mssql.sql
+```
+### For docker container
+
+First, connect to the docker container (assuming the `container_name` is still `vocadb-dev-db` in the `docker-compose.yml` example).
+
+```
+docker exec -it vocadb-dev-db bash
+```
+
+Then, inside the docker container, connect to the database.
+
+```
+/opt/mssql-tools/bin/sqlcmd -S localhost -U SA -P "Y0urV0c@DBStr0ngP@ssw0rd"
+```
+
+At this point, you can follow the [method for the native installation](#For-native-installation).
+
+To download the schema creation script into the container, you can first download it in the host machine, Then [bind mount](https://docs.docker.com/compose/compose-file/compose-file-v3/#volumes) it into the container. Then, connect to the docker container again, and run the script against the database.
+
+```
+/opt/mssql-tools/bin/sqlcmd -S localhost -U SA -P "Y0urV0c@DBStr0ngP@ssw0rd" -i /where/you/mount/the/empty-mssql.sql
 ```
 
 ## Install FluentMigrator
@@ -99,7 +152,7 @@ Connection String Example:
 
 If you encounter an error related to Kerberos, you may need to update the connection string with `Integrated security=false;`. 
 
-For other errors, you may need to install the .NET 5 SDK to perform the migration.
+For other errors, you may need to install the .NET 5 SDK to perform the migration. Although it should work with .NET 7.
 
 For more information see [Starting with FluentMigrator](https://fluentmigrator.github.io/articles/quickstart.html?tabs=runner-dotnet-fm).
 
