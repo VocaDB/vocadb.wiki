@@ -16,7 +16,7 @@ git submodule update --init
 ## Install Visual Studio Code
 Go to https://code.visualstudio.com/ and download for Linux.
 
-## Install .NET 6
+## Install .NET 7
 Make sure your system meets the [.NET dependencies and requirements](https://docs.microsoft.com/en-us/dotnet/core/install/linux).
 
 Download the [dotnet-install script](https://docs.microsoft.com/en-us/dotnet/core/tools/dotnet-install-script) from https://dot.net/v1/dotnet-install.sh. When your download completes, open a terminal and run the following commands.
