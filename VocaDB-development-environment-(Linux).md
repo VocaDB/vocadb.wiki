@@ -58,7 +58,9 @@ For more information, see [Installing Node.js via package manager](https://nodej
 See [Installation guidance for SQL Server on Linux](https://docs.microsoft.com/en-us/sql/linux/sql-server-linux-setup?view=sql-server-ver15#platforms).
 
 ### Docker
-Create a `docker-compose.yml` file as the following:
+Assuming you already have a working [docker installation](https://docs.docker.com/engine/install/ubuntu/)
+
+Create a `docker-compose.yml` file.
 
 ```
 version: '3.9'
@@ -72,7 +74,7 @@ services:
       - MSSQL_SA_PASSWORD=Y0urV0c@DBStr0ngP@ssw0rd
     volumes:
       - ./db:/var/opt/mssql
-      - <your other directory on host>:<some directory in container>
+      - <your other directory on host>:<some directory in container> # this is how you share files between host machine and the container
     ports:
       - 1433:1433
     cap_add:
@@ -83,7 +85,7 @@ services:
 At the directory of the `docker-compose.yml` file, run `docker compose up -d` to bring up the SQL Server. The database content will be persisted in the `./db` directory in the host machine.
 To stop the server, run `docker compose down`.
 
-For more reference on Microsoft SQL Server in Docker, see this [Microsoft reference](https://learn.microsoft.com/en-us/sql/linux/quickstart-install-connect-docker?view=sql-server-linux-ver16&pivots=cs1-bash)
+For more information, see [Quickstart: Run SQL Server Linux container images with Docker](https://learn.microsoft.com/en-us/sql/linux/quickstart-install-connect-docker?view=sql-server-linux-ver16&pivots=cs1-bash)
 
 ## Create a new database
 
@@ -102,15 +104,16 @@ Example:
 ```
 sqlcmd -U login_id -S localhost -d VocaloidSite -i ./empty-mssql.sql
 ```
+
 ### For docker container
 
-First, connect to the docker container (assuming the `container_name` is still `vocadb-dev-db` in the `docker-compose.yml` example).
+First, connect into the docker container (assuming the `container_name` is still `vocadb-dev-db` in the `docker-compose.yml` example).
 
 ```
 docker exec -it vocadb-dev-db bash
 ```
 
-Then, inside the docker container, connect to the database.
+Then, **inside** the docker container, connect to the database.
 
 ```
 /opt/mssql-tools/bin/sqlcmd -S localhost -U SA -P "Y0urV0c@DBStr0ngP@ssw0rd"
