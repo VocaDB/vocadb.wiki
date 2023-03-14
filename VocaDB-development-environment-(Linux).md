@@ -10,6 +10,7 @@ For more information, see [Download for Linux and Unix](https://git-scm.com/down
 ## Clone the repo
 ```bash
 git clone https://github.com/VocaDB/vocadb.git
+cd vocadb
 git submodule update --init
 ```
 
@@ -62,7 +63,7 @@ Assuming you already have a working [docker installation](https://docs.docker.co
 
 Create a `docker-compose.yml` file.
 
-``` yml
+```yml
 version: '3.9'
 
 services:
@@ -144,7 +145,7 @@ dotnet build
 Execute the migration.
 
 ```bash
-dotnet-fm migrate -p sqlserver -c "Data Source=.;Initial Catalog=VocaloidSite; Trusted_Connection=True;" -a "./bin/Debug/net472/VocaDb.Migrations.dll"
+dotnet-fm migrate -p sqlserver -c "Data Source=.; Initial Catalog=VocaloidSite; Trusted_Connection=True;" -a "./bin/Debug/net472/VocaDb.Migrations.dll"
 ```
 
 Connection String Example:
