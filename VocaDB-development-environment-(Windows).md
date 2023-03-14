@@ -32,6 +32,8 @@ The main web.config refers to additional configuration files which contain sensi
     <add key="StaticContentPath" value="C:\VocaDB-data\" />
     <add key="StaticContentHost" value="http://localhost:39392/vdbstatic" />
     <add key="StaticContentHostSSL" value="http://localhost:39392/vdbstatic" />
+    <add key="TwitterConsumerKey" value="(Your Twitter Consumer Key goes here)" />
+    <add key="TwitterConsumerSecret" value="(Your Twitter Consumer Secret goes here)" />
 </appSettings>
 ```
 
