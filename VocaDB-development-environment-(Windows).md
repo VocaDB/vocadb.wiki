@@ -21,32 +21,40 @@ The main web.config refers to additional configuration files which contain sensi
 
 ### Minimal configuration
 #### appsettings.config
-    <?xml version='1.0' encoding='utf-8'?>
-    <appSettings>
-        <add key="ConnectionStringName" value="Local" />
-        <!-- Host address of the site. Appended to absolute URLs. May be HTTP or HTTPS -->
-        <add key="HostAddress" value="http://localhost:39390" />
-        <!-- Host address used for login or otherwise when SSL should be used. -->
-        <add key="HostAddressSecure" value="http://localhost:39390" />
-        <add key="StaticContentPath" value="C:\VocaDB-data\" />
-        <add key="StaticContentHost" value="http://localhost:39392/vdbstatic" />
-        <add key="StaticContentHostSSL" value="http://localhost:39392/vdbstatic" />
-    </appSettings>
+```xml
+<?xml version='1.0' encoding='utf-8'?>
+<appSettings>
+    <add key="ConnectionStringName" value="Local" />
+    <!-- Host address of the site. Appended to absolute URLs. May be HTTP or HTTPS -->
+    <add key="HostAddress" value="http://localhost:39390" />
+    <!-- Host address used for login or otherwise when SSL should be used. -->
+    <add key="HostAddressSecure" value="http://localhost:39390" />
+    <add key="StaticContentPath" value="C:\VocaDB-data\" />
+    <add key="StaticContentHost" value="http://localhost:39392/vdbstatic" />
+    <add key="StaticContentHostSSL" value="http://localhost:39392/vdbstatic" />
+</appSettings>
+```
 
 #### connections.config
-    <?xml version='1.0' encoding='utf-8'?>
-    <connectionStrings>
-        <!-- Use IIS AppPool -->
-        <add name="Local" connectionString="Data Source=.;Initial Catalog=VocaloidSite; Trusted_Connection=True;" />
-    </connectionStrings>
+```xml
+<?xml version='1.0' encoding='utf-8'?>
+<connectionStrings>
+    <!-- Use IIS AppPool -->
+    <add name="Local" connectionString="Data Source=.; Initial Catalog=VocaloidSite; Trusted_Connection=True;" />
+</connectionStrings>
+```
 
 #### machinekey.config
-    <?xml version='1.0' encoding='utf-8'?>
-    <machineKey />
+```xml
+<?xml version='1.0' encoding='utf-8'?>
+<machineKey />
+```
 
 #### smtp.config
-    <?xml version='1.0' encoding='utf-8'?>
-    <smtp />
+```xml
+<?xml version='1.0' encoding='utf-8'?>
+<smtp />
+```
 
 ## Web server (IIS) configuration
 Make sure you give write permissions to the web folder for whatever account you're using for running the site (such as your own user account or IIS AppPool (recommended if running in IIS)).
