@@ -1,14 +1,14 @@
 NOTE: This has only been tested on Linux Mint 20.2 (Ubuntu 20.04), but it should work on other Linux distributions as well.
 
 ## Install Git
-```
+```bash
 sudo apt install git
 ```
 
 For more information, see [Download for Linux and Unix](https://git-scm.com/download/linux).
 
 ## Clone the repo
-```
+```bash
 git clone https://github.com/VocaDB/vocadb.git
 git submodule update --init
 ```
@@ -21,7 +21,7 @@ Make sure your system installed the [.NET dependencies and requirements](https:/
 
 Download the [dotnet-install script](https://docs.microsoft.com/en-us/dotnet/core/tools/dotnet-install-script) from https://dot.net/v1/dotnet-install.sh. When your download completes, open a terminal and run the following commands.
 
-```
+```bash
 ./dotnet-install.sh -c Current
 export DOTNET_ROOT=$HOME/.dotnet
 export PATH=$PATH:$HOME/.dotnet
@@ -29,23 +29,23 @@ export PATH=$PATH:$HOME/.dotnet
 
 You can install a specific version by altering the `-c` parameter to indicate the specific version. The following command installs .NET SDK 5.0.
 
-```
+```bash
 ./dotnet-install.sh -c 5.0
 ```
 
 Verify installation by running the `dotnet` command in your terminal.
-```
+```bash
 dotnet --version
 ```
 
 ## Install Node.js and npm
-```
+```bash
 curl -fsSL https://deb.nodesource.com/setup_16.x | sudo -E bash -
 sudo apt-get install -y nodejs
 ```
 
 Verify installation by running the following commands in your terminal.
-```
+```bash
 node --version
 npm --version
 ```
@@ -93,7 +93,7 @@ For more information, see [Quickstart: Run SQL Server Linux container images wit
 
 Connect to your new SQL Server instance, and create a new database named `VocaloidSite`.
 
-```
+```sql
 CREATE DATABASE VocaloidSite
 GO
 ```
@@ -101,7 +101,7 @@ GO
 Download the [schema creation script](https://vocaloid.eu/vocadb/empty-mssql.sql) and run it against that database.
 
 Example:
-```
+```bash
 sqlcmd -U login_id -S localhost -d VocaloidSite -i ./empty-mssql.sql
 ```
 
@@ -109,13 +109,13 @@ sqlcmd -U login_id -S localhost -d VocaloidSite -i ./empty-mssql.sql
 
 First, connect into the docker container (assuming the `container_name` is still `vocadb-dev-db` in the `docker-compose.yml` example).
 
-```
+```bash
 docker exec -it vocadb-dev-db bash
 ```
 
 Then, **inside** the docker container, connect to the database.
 
-```
+```bash
 /opt/mssql-tools/bin/sqlcmd -S localhost -U SA -P "Y0urV0c@DBStr0ngP@ssw0rd"
 ```
 
@@ -123,7 +123,7 @@ At this point, you can follow the [method for the native installation](#For-nati
 
 To download the schema creation script into the container, you can first download it in the host machine, Then [bind mount](https://docs.docker.com/compose/compose-file/compose-file-v3/#volumes) it into the container. Then, connect to the docker container again, and run the script against the database.
 
-```
+```bash
 /opt/mssql-tools/bin/sqlcmd -S localhost -U SA -P "Y0urV0c@DBStr0ngP@ssw0rd" -i /where/you/mount/the/empty-mssql.sql
 ```
 
@@ -131,19 +131,19 @@ To download the schema creation script into the container, you can first downloa
 
 Install the `dotnet-fm` tool.
 
-```
+```bash
 dotnet tool install -g FluentMigrator.DotNet.Cli
 export PATH="$PATH:$HOME/.dotnet/tools/"
 ```
 
-```
+```bash
 cd ./VocaDb.Migrations
 dotnet build
 ```
 
 Execute the migration.
 
-```
+```bash
 dotnet-fm migrate -p sqlserver -c "Data Source=.;Initial Catalog=VocaloidSite; Trusted_Connection=True;" -a "./bin/Debug/net472/VocaDb.Migrations.dll"
 ```
 
@@ -167,7 +167,7 @@ See [Compiling Assets](https://github.com/VocaDB/vocadb/wiki/VocaDB-development-
 
 ## Starting the server
 
-```
+```bash
 cd ./VocaDbWeb
 dotnet build
 dotnet run
