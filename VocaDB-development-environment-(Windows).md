@@ -23,14 +23,14 @@ The main web.config refers to additional configuration files which contain sensi
 #### appsettings.config
     <?xml version='1.0' encoding='utf-8'?>
     <appSettings>
-	<add key="ConnectionStringName" value="Local" />
-	<!-- Host address of the site. Appended to absolute URLs. May be HTTP or HTTPS -->
-	<add key="HostAddress" value="http://localhost:39390" />
-	<!-- Host address used for login or otherwise when SSL should be used. -->
-	<add key="HostAddressSecure" value="http://localhost:39390" />
-	<add key="StaticContentPath" value="C:\VocaDB-data\" />
-	<add key="StaticContentHost" value="http://localhost:39392/vdbstatic" />
-	<add key="StaticContentHostSSL" value="http://localhost:39392/vdbstatic" />
+        <add key="ConnectionStringName" value="Local" />
+        <!-- Host address of the site. Appended to absolute URLs. May be HTTP or HTTPS -->
+        <add key="HostAddress" value="http://localhost:39390" />
+        <!-- Host address used for login or otherwise when SSL should be used. -->
+        <add key="HostAddressSecure" value="http://localhost:39390" />
+        <add key="StaticContentPath" value="C:\VocaDB-data\" />
+        <add key="StaticContentHost" value="http://localhost:39392/vdbstatic" />
+        <add key="StaticContentHostSSL" value="http://localhost:39392/vdbstatic" />
     </appSettings>
 
 #### connections.config
