@@ -12,25 +12,22 @@ Sorry, at the moment there's some manual work involved, and you need some techni
 
 ## Editing the resource files
 
-VocaDB user interface is translated with [.resx resource files](https://msdn.microsoft.com/en-us/library/ekyft91f(v=vs.100).aspx). Most of the resources are under these folders:
-[Web\App_GlobalResources](https://github.com/VocaDB/vocadb/tree/main/VocaDbWeb.Resources/App_GlobalResources), 
-[Web\Resources](https://github.com/VocaDB/vocadb/tree/main/VocaDbWeb.Resources/Resources) and 
-[Model\Resources](https://github.com/VocaDB/vocadb/tree/main/VocaDbModel/Resources) (including subfolders).
+The VocaDB user interface is translated with [`.resx` resource files](https://msdn.microsoft.com/en-us/library/ekyft91f(v=vs.100).aspx). The files are located in a separate repository, at [vocadb-loc](https://github.com/VocaDB/vocadb-loc).
 
-Note that you only need to care about the files ending with ".resx" and no other dots in the name. For example AlbumCollectionStatusNames.resx, you **don't** need AlbumCollectionStatusNames.fi.resx or AlbumCollectionStatusNames.Designer.cs.
+Note that you only need to care about the files ending with `.resx` and no other dots in the name; for example, `AlbumCollectionStatusNames.resx`, and **not** `AlbumCollectionStatusNames.fi.resx` or `AlbumCollectionStatusNames.Designer.cs`.
 
 To edit these files you'll need a resource file editor such as [ResX Resource Manager](https://github.com/tom-englert/ResXResourceManager/releases) or [Zeta resource editor](http://zetaresourceeditor.codeplex.com/).
 
 Editing the files can be done in one of two possible ways.
 
-### Forking the repository on Github (preferred)
+### Forking the repository on GitHub (preferred)
 
-* [Fork](https://help.github.com/articles/fork-a-repo/) the [repository](https://github.com/VocaDB/vocadb) on Github.
+* [Fork](https://help.github.com/articles/fork-a-repo/) the [repository](https://github.com/VocaDB/vocadb-loc) on GitHub.
 * [Clone](https://help.github.com/articles/cloning-a-repository/) the repository to your PC.
 * Copy the original resource file and name it with the culture-specific suffix. 
 ** For example, AlbumCollectionStatusNames.resx for German would be named AlbumCollectionStatusNames.de.resx.
 * Commit your changes and send a pull request to the original repository.
 
 ### Downloading the repository (if you're not comfortable with version control)
-* Download the whole [repository](https://github.com/VocaDB/vocadb/) as a .zip file from Github.
+* Download the whole [repository](https://github.com/VocaDB/vocadb/) as a .zip file from GitHub.
 * Copy and rename the resource files as mentioned above, edit the copied files.
