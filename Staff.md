@@ -18,7 +18,7 @@
   * Site news, announcements: andreoda, Shiroizu
 * Patreon page: 
 * Promotion: andreoda
-* GitHub: riipah
+* GitHub: 
   * Technical documentation
   * Development, technical planning
   * Responding to requests on the issues list
