@@ -14,13 +14,13 @@
   * Responding to tweets regarding the site
 * VocaDB support email group: Shiroizu
 * Blog:
-  * Hosting: MrMeteor
+  * Hosting: 
   * Site news, announcements: andreoda, Shiroizu
-* Patreon page: MrMeteor
+* Patreon page: 
 * Promotion: andreoda
 * GitHub: riipah
   * Technical documentation
   * Development, technical planning
   * Responding to requests on the issues list
-* Server management: MrMeteor
+* Server management: 
   * Server security, upgrades, backups
