@@ -34,6 +34,9 @@ The main web.config refers to additional configuration files which contain sensi
     <add key="StaticContentHostSSL" value="http://localhost:39392/vdbstatic" />
     <add key="TwitterConsumerKey" value="(Your Twitter Consumer Key goes here)" />
     <add key="TwitterConsumerSecret" value="(Your Twitter Consumer Secret goes here)" />
+    <!-- Test recaptcha key so that the /User/Create page works properly. -->
+    <add key="ReCAPTCHAPublicKey" value="6LeIxAcTAAAAAJcZVRqyHh71UMIEGNQ_MXjiZKhI" />
+    <add key="ReCAPTCHAKey" value="6LeIxAcTAAAAAGG-vFI1TnRWxMZNFuojJ4WifJWe" />
 </appSettings>
 ```
 
