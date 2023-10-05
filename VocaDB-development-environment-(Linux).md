@@ -151,7 +151,7 @@ dotnet-fm migrate -p sqlserver -c "Data Source=.; Initial Catalog=VocaloidSite; 
 Connection String Example:
 
 ```
-"Data Source=localhost;Initial Catalog=VocaloidSite;Integrated Security=False;User Id=userid;Password=password;MultipleActiveResultSets=True;"
+"Data Source=localhost;Initial Catalog=VocaloidSite;Integrated Security=False;User Id=AS;Password=Y0urV0c@DBStr0ngP@ssw0rd;MultipleActiveResultSets=True;"
 ```
 
 If you encounter an error related to Kerberos, you may need to update the connection string with `Integrated security=false;`. 
