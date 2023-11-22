@@ -1,7 +1,7 @@
 Taken from: https://wiki.vocadb.net/wiki/10/translating-vocadb
 
 ## Note
-We are currently not looking for translating VocaDB into additional languages with the exception of Korean. 
+We are currently not looking for translating VocaDB into additional languages. 
 
 Updates to the existing translations, especially Japanese and Chinese are very welcome.
 
